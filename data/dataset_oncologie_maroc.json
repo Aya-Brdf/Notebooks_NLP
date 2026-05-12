@@ -1,0 +1,2787 @@
+[
+  {
+    "id": "doc_001",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "HER2 positif - Stade localisé",
+    "titre": "Traitement néo-adjuvant du cancer du sein HER2+",
+    "contenu": "Environ 15 à 20% des cancers du sein présentent une surexpression ou une amplification de l'HER2, définie par 3 croix en IHC ou 2 croix complétée par une technique de FISH ou CISH positive. Le double blocage par Pertuzumab et Trastuzumab est le standard en néoadjuvant depuis la publication de l'étude Neosphere, qui avait montré une augmentation significative de la pCR après l'ajout du Pertuzumab à un schéma à base de Trastuzumab dans les tumeurs Her2+ de stade II ou III.",
+    "protocoles": [
+      "3-4 cycles EC100 (Epirubicine 100mg/m² J1, Cyclophosphamide 500mg/m² J1) suivis de 3-4 cycles Docetaxel 100mg/m² J1 q21j + Trastuzumab 8mg/kg (1er cycle) puis 6mg/kg/21j + Pertuzumab 840mg (1er cycle) puis 420mg q21j",
+      "4 AC60 (Doxorubicine 60mg/m² + Cyclophosphamide 600mg/m²) + 12 Paclitaxel hebdomadaire (80mg/m²) + Trastuzumab + Pertuzumab",
+      "6 cures Docetaxel (75mg/m²) + Carboplatine (AUC6) + Trastuzumab + Pertuzumab"
+    ],
+    "contexte_marocain": "Le Pertuzumab a l'AMM au Maroc. Si pas d'accès au Pertuzumab, les mêmes schémas avec le Trastuzumab seul sont utilisés.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "HER2+",
+      "cancer du sein",
+      "néo-adjuvant",
+      "Trastuzumab",
+      "Pertuzumab",
+      "double blocage",
+      "pCR"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Environ 15 à 20% des cancers du sein ont une protéine appelée HER2 en excès. Avant l'opération, on donne une chimiothérapie avec deux médicaments ciblés (Trastuzumab et Pertuzumab) qui bloquent cette protéine, ce qui augmente les chances de faire disparaître la tumeur.",
+    "questions_possibles": [
+      "Quel traitement avant l'opération pour un cancer du sein HER2+ ?",
+      "Qu'est-ce que le double blocage HER2 et comment ça marche ?",
+      "Est-ce que le Pertuzumab est disponible au Maroc pour le cancer du sein ?",
+      "Quels médicaments ciblés donne-t-on avant la chirurgie pour un HER2+ ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_002",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "HER2 positif - Post néo-adjuvant",
+    "titre": "Traitement adjuvant post-néoadjuvant du cancer du sein HER2+",
+    "contenu": "En cas de réponse histologique complète (pCR), le Trastuzumab +/- le Pertuzumab (groupe à haut risque avec atteinte ganglionnaire initiale) doivent être poursuivis après l'acte chirurgical, pour compléter la durée totale de 18 cycles. En l'absence de pCR, le TDM1 en adjuvant a montré une réduction du risque de rechute de moitié dans l'étude Katherine. C'est le standard dans cette situation. Ce produit a l'AMM au Maroc dans cette indication.",
+    "protocoles": [
+      "En cas de pCR : Trastuzumab +/- Pertuzumab pour compléter une durée totale de 18 cycles",
+      "En l'absence de pCR : TDM1 (Trastuzumab emtansine) pour compléter une durée totale de 18 cycles",
+      "Si pas d'accès au Pertuzumab ou au TDM1 : Trastuzumab seul"
+    ],
+    "contexte_marocain": "Le TDM1 a l'AMM au Maroc dans cette indication. Le Pertuzumab a l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "HER2+",
+      "TDM1",
+      "pCR",
+      "adjuvant",
+      "Trastuzumab",
+      "étude Katherine"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Après l'opération, si la tumeur a complètement disparu grâce à la chimio, on continue le Trastuzumab. Si la tumeur n'a pas totalement disparu, on passe à un médicament plus puissant appelé TDM1, qui réduit beaucoup le risque de voir le cancer revenir.",
+    "questions_possibles": [
+      "Quel traitement après la chirurgie si le cancer du sein HER2+ n'a pas complètement répondu ?",
+      "Qu'est-ce que le TDM1 et comment fonctionne-t-il ?",
+      "Que faire en cas de réponse incomplète au traitement initial pour un HER2+ ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_003",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "HER2 positif - Adjuvant sans néo-adjuvant",
+    "titre": "Traitement adjuvant (sans néo-adjuvant) du cancer du sein HER2+",
+    "contenu": "Toutes les patientes Her2-neu positives doivent recevoir du Trastuzumab en adjuvant pendant 12 mois (18 cycles au total). Pour les patientes avec une tumeur de moins de 2 cm et pN0, le schéma Tolaney (12 séances de Paclitaxel hebdomadaires + Trastuzumab) est l'option préférée à discuter en RCP. Pour les patientes à haut risque (atteinte ganglionnaire), l'ajout du Pertuzumab au Trastuzumab améliore la survie sans maladie invasive (étude Aphinity). L'AMM marocaine du Pertuzumab en adjuvant est validée pour les cancers HER2+ à haut risque.",
+    "protocoles": [
+      "3-4 EC100 puis 3-4 Docetaxel 100mg/m² q21j + Trastuzumab 8mg/kg puis 6mg/kg/21j +/- Pertuzumab 840mg puis 420mg pour 18 cycles",
+      "4 AC60 + 12 Paclitaxel hebdomadaire (80mg/m²) + Trastuzumab +/- Pertuzumab pour 18 cycles",
+      "Schéma Tolaney : 12 Paclitaxel hebdomadaire (80mg/m²) + Trastuzumab pendant 1 an",
+      "6 cycles Docetaxel + Cyclophosphamide + Trastuzumab +/- Pertuzumab puis Trastuzumab +/- Pertuzumab 1 an au total",
+      "Neratinib : 240mg par jour en continu pendant un an (AMM Maroc disponible)"
+    ],
+    "contexte_marocain": "Pertuzumab et Neratinib ont l'AMM au Maroc en adjuvant pour les cancers HER2+ à haut risque.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "HER2+",
+      "adjuvant",
+      "Trastuzumab",
+      "Pertuzumab",
+      "Neratinib",
+      "Aphinity",
+      "Tolaney",
+      "pN0"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer du sein HER2+ opéré directement, on donne ensuite 18 cycles de Trastuzumab après l'opération. Pour les tumeurs à haut risque de récidive, on peut associer le Pertuzumab.",
+    "questions_possibles": [
+      "Quel traitement après l'opération pour un cancer du sein HER2+ ?",
+      "Combien de cycles de Trastuzumab faut-il après la chirurgie ?",
+      "Quand utilise-t-on le Pertuzumab en traitement adjuvant au Maroc ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_004",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Triple négatif - Stade localisé",
+    "titre": "Traitement néo-adjuvant du cancer du sein triple négatif (TNBC)",
+    "contenu": "Les cancers du sein triple-négatifs (TN) se définissent par la négativité des récepteurs aux estrogènes (RO), à la progestérone (RP) et HER2. Ils surviennent le plus souvent chez des femmes jeunes et sont associés à un risque élevé de métastases et de décès. L'association Pembrolizumab + chimiothérapie (4 cycles de Carboplatine-Paclitaxel puis 4 cycles d'AC ou EC tous les 21 jours) puis poursuite du Pembrolizumab en adjuvant a entraîné une amélioration significative de la pCR et de la survie sans événement à distance dans les TNBC de stades II et III (étude Keynote 522).",
+    "protocoles": [
+      "Pembrolizumab 200mg q3s + 4 cycles Paclitaxel (80mg/m² J1,J8,J15)/Carboplatine (AUC5 J1) q3s puis 4 AC60 q3s",
+      "Schéma dose dense : 4 AC60 + GCSF q2s puis 12 Paclitaxel hebdomadaire (80mg/m²)",
+      "Schéma dose dense : 4 AC60 + GCSF q2s puis 12 Paclitaxel hebdomadaires + 4 Carboplatine AUC5 q3s",
+      "Schéma classique : 4 AC60 q3s puis 12 Paclitaxel hebdomadaire +/- 4 Carboplatine AUC5 q3s",
+      "Option si CI anthracyclines : 4 CMF (Methotrexate IV 40mg/m² + Cyclophosphamide 600mg/m² + 5FU 500mg/m²) J1 et J8, J1=J28 puis 12 Paclitaxel hebdomadaire"
+    ],
+    "contexte_marocain": "Le Pembrolizumab a l'approbation FDA et EMA. L'ajout du Carboplatine est une option valide retenue par le consensus de Saint Gallen 2023.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "triple négatif",
+      "TNBC",
+      "Pembrolizumab",
+      "Keynote 522",
+      "Carboplatine",
+      "néo-adjuvant",
+      "pCR"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le cancer du sein triple négatif (TN) ne répond ni aux hormones ni aux traitements anti-HER2. Il touche souvent les femmes jeunes. Le traitement avant l'opération associe une chimiothérapie et un médicament d'immunothérapie (Pembrolizumab) pour augmenter les chances de rémission complète.",
+    "questions_possibles": [
+      "Quel est le traitement avant la chirurgie pour un cancer du sein triple négatif ?",
+      "Comment traite-t-on un cancer du sein triple négatif au Maroc ?",
+      "Pourquoi utilise-t-on le Pembrolizumab dans le cancer triple négatif ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_005",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Triple négatif - Post néo-adjuvant",
+    "titre": "Traitement adjuvant post néo-adjuvant du TNBC",
+    "contenu": "En cas de réponse histologique complète, aucun traitement n'est indiqué (hormis la poursuite du Pembrolizumab pendant 6 mois si reçu en néoadjuvant). La présence d'un résidu tumoral post néo-adjuvant est un facteur de mauvais pronostic et justifie un traitement de rattrapage. La Capecitabine pendant 6 mois (étude CreateX) améliore la SSE et la SG. L'Olaparib pendant 1 an améliore significativement la survie sans maladie invasive et la SG des patients avec mutation germinale de BRCA.",
+    "protocoles": [
+      "Pembrolizumab 200mg q3s pendant 9 cycles si reçu en néo-adjuvant (en l'absence de pCR)",
+      "Capecitabine 2000mg/m² pendant 14 jours puis repos 7 jours pendant 6 mois (8 cures) en absence de pCR",
+      "Olaparib 300mg deux fois par jour pendant 1 an per os en absence de pCR si mutation germinale de BRCA"
+    ],
+    "contexte_marocain": "L'Olaparib est une nouvelle option pour les cancers avec mutation germinale BRCA dans cette indication.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "TNBC",
+      "Capecitabine",
+      "Olaparib",
+      "BRCA",
+      "post-néoadjuvant",
+      "résidu tumoral",
+      "CreateX"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si, après le traitement, il reste un peu de tumeur, on donne un traitement supplémentaire (Capécitabine ou Olaparib) pour réduire le risque de récidive. Si la tumeur a complètement disparu, aucun traitement supplémentaire n'est nécessaire, sauf continuer l'immunothérapie si elle a été commencée.",
+    "questions_possibles": [
+      "Quel traitement après l'opération si une tumeur triple négative n'a pas complètement disparu ?",
+      "Qu'est-ce que l'Olaparib et quand l'utilise-t-on dans le cancer du sein ?",
+      "Rôle de la Capécitabine dans le cancer triple négatif post-chirurgie."
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_006",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "RH+/HER2- - Stade métastatique",
+    "titre": "Traitement du cancer du sein avancé RH+/HER2-",
+    "contenu": "Ces cancers représentent 65% des cancers du sein. Dans les stades métastatiques, on assiste à un recul de l'usage de la chimiothérapie au profit de l'hormonothérapie et des thérapies ciblées. Les inhibiteurs de CDK4/6 (Palbociclib, Ribociclib, Abémaciclib) associés à l'hormonothérapie sont devenus le standard en première ligne. Les inhibiteurs de PARP (Olaparib, Talazoparib) sont une option chez les patientes avec mutation germinale BRCA. L'Evérolimus en association à l'Exémestane est une option thérapeutique validée.",
+    "protocoles": [
+      "Hormonothérapie : Tamoxifène, inhibiteurs de l'aromatase (Létrozole, Anastrozole, Exémestane), Fulvestrant",
+      "CDK4/6 + hormonothérapie : Palbociclib + Létrozole/Fulvestrant, Ribociclib + Létrozole/Fulvestrant, Abémaciclib + Fulvestrant/inhibiteur aromatase",
+      "Evérolimus 10mg/j + Exémestane 25mg/j",
+      "Olaparib 300mg x2/j si mutation germinale BRCA",
+      "Inhibiteurs de PI3K (Alpelisib) si mutation PIK3CA + Fulvestrant"
+    ],
+    "contexte_marocain": "Les inhibiteurs de CDK4/6 ont l'AMM au Maroc. L'Evérolimus + Exémestane est une option accessible.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "RH+",
+      "HER2-",
+      "CDK4/6",
+      "hormonothérapie",
+      "Palbociclib",
+      "Ribociclib",
+      "Olaparib",
+      "BRCA",
+      "métastatique"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour les cancers du sein avancés qui dépendent des hormones, on utilise des traitements hormonaux en comprimés. On y associe souvent une nouvelle classe de médicaments (inhibiteurs CDK4/6), ce qui permet de mieux contrôler la maladie et de repousser l'utilisation de la chimiothérapie.",
+    "questions_possibles": [
+      "Quel est le traitement standard pour un cancer du sein hormonodépendant métastatique ?",
+      "Que sont les inhibiteurs de CDK4/6 et comment agissent-ils ?",
+      "Comment traite-t-on un cancer du sein RH+/HER2- métastatique au Maroc ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_007",
+    "categorie": "Cancer de l'ovaire",
+    "sous_categorie": "Stades localisés (I-IIA)",
+    "titre": "Traitement du cancer de l'ovaire épithélial localisé",
+    "contenu": "La chimiothérapie adjuvante à base de platines améliore la survie sans progression et la survie globale dans les stades précoces. La chimiothérapie adjuvante est un standard dans le carcinome à cellules claires ovariens de stade I. Elle peut être non-indiquée dans les stades IA grade 1 et stade IB grade 1 pour les types séreux, mucineux, endométrioïde, et tumeurs de Brenner. Les stades précoces de haut risque doivent être traités par chimiothérapie adjuvante.",
+    "protocoles": [
+      "Paclitaxel 175mg/m² + Carboplatine AUC5 (3 à 6 cycles) tous les 21 jours"
+    ],
+    "contexte_marocain": "Protocole standard recommandé au Maroc : Paclitaxel + Carboplatine.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer ovaire",
+      "carcinome épithélial",
+      "Paclitaxel",
+      "Carboplatine",
+      "stade localisé",
+      "adjuvant"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Après l'opération d'un cancer de l'ovaire à un stade précoce, une chimiothérapie (Paclitaxel + Carboplatine) est souvent recommandée pour réduire le risque que le cancer revienne, sauf pour certaines tumeurs de très bon pronostic.",
+    "questions_possibles": [
+      "Quel est le traitement après l'opération pour un cancer de l'ovaire localisé ?",
+      "Combien de cycles de chimiothérapie pour un cancer de l'ovaire stade précoce ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_008",
+    "categorie": "Cancer de l'ovaire",
+    "sous_categorie": "Stades avancés - Première ligne",
+    "titre": "Traitement du cancer de l'ovaire stades avancés (IIB-IV) - 1ère ligne",
+    "contenu": "Dans les stades III et IV non résécables d'emblée, 3 cycles de chimiothérapie néo-adjuvante sont indiqués, suivis d'une chirurgie de cytoréduction d'intervalle, puis de chimiothérapie adjuvante. Le bevacizumab a obtenu l'AMM européenne et marocaine pour le cancer de l'ovaire. Les inhibiteurs de PARP (Olaparib, Niraparib) sont validés comme traitement de maintenance dès la prise en charge initiale. L'Olaparib en maintenance pendant au moins 2 ans chez les patientes BRCA mutées a montré 67% des patientes en vie à 7 ans versus 45% sous placebo (étude SOLO1).",
+    "protocoles": [
+      "6 cycles Paclitaxel 175mg/m² + Carboplatine AUC5 q21j",
+      "6 cycles Bevacizumab 7.5mg/Kg + Paclitaxel 175mg/m² + Carboplatine AUC5 puis 12 cycles Bevacizumab (stades IIIB-IV)",
+      "Si réponse à la 1ère ligne et BRCA muté : Olaparib 300mg 2 fois/j (maintien)",
+      "Si réponse et HRD+ : Olaparib 300mg 2 fois/j pendant 2 ans maximum",
+      "Si Bevacizumab inclus en 1ère ligne : Bevacizumab 7.5mg/kg en maintien (15 mois maximum)"
+    ],
+    "contexte_marocain": "Le Bevacizumab et l'Olaparib ont l'AMM au Maroc. Le Niraparib est indiqué scientifiquement mais n'a pas encore l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer ovaire",
+      "stade avancé",
+      "Bevacizumab",
+      "Olaparib",
+      "PARP",
+      "BRCA",
+      "HRD",
+      "maintenance",
+      "SOLO1"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour les cancers de l'ovaire avancés, on commence par 3 cures de chimiothérapie, puis on opère, puis on refait de la chimiothérapie. On peut ajouter du Bevacizumab (un anticorps) et, après la chimio, des comprimés d'Olaparib (inhibiteur PARP) pour maintenir la rémission, surtout en cas de mutation BRCA.",
+    "questions_possibles": [
+      "Quel est le traitement complet pour un cancer de l'ovaire à un stade avancé ?",
+      "Qu'est-ce que le traitement de maintenance par Olaparib ?",
+      "Comment soigne-t-on un cancer de l'ovaire stade 3 ou 4 au Maroc ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_009",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Maladie localisée",
+    "titre": "Traitement du cancer du col utérin localisé",
+    "contenu": "Le traitement du cancer du col utérin localisé repose sur la radiochimiothérapie concomitante. Le cisplatine hebdomadaire est l'agent de chimiosensibilisation de référence en association à la radiothérapie. La chirurgie (hystérectomie radicale) est une option pour les stades précoces IA2 et IB1.",
+    "protocoles": [
+      "Cisplatine 40mg/m² J1 hebdomadaire (6 cycles) en concomitant à la radiothérapie",
+      "Carboplatine AUC2 hebdomadaire si contre-indication au cisplatine en concomitant à la radiothérapie"
+    ],
+    "contexte_marocain": "La radiochimiothérapie concomitante est disponible dans les centres d'oncologie marocains (INO, CHU).",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer col utérin",
+      "radiochimiothérapie",
+      "Cisplatine",
+      "stade localisé",
+      "hystérectomie radicale"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le traitement standard pour un cancer du col utérin localisé (qui n'a pas encore trop grossi) est la radiothérapie associée à une petite dose de chimiothérapie (Cisplatine). Pour les tous premiers stades, une opération peut aussi être proposée.",
+    "questions_possibles": [
+      "Quel traitement propose-t-on pour un cancer du col utérin diagnostiqué tôt ?",
+      "Qu'est-ce que la radiochimiothérapie concomitante pour le cancer du col ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_010",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Maladie métastatique",
+    "titre": "Traitement du cancer du col utérin métastatique ou récidivant",
+    "contenu": "La chimiothérapie à base de cisplatine est le traitement de référence dans la maladie récidivante ou métastatique. L'association Pembrolizumab + chimiothérapie ± Bevacizumab a démontré un bénéfice en survie globale dans les tumeurs avec expression de PD-L1 (étude Keynote-826). Le bevacizumab en association à la chimiothérapie (étude GOG-240) a montré un bénéfice en survie globale.",
+    "protocoles": [
+      "Cisplatine 50mg/m² J1 + Paclitaxel 135-175mg/m² J1 + Bevacizumab 15mg/kg q21j",
+      "Carboplatine AUC5 + Paclitaxel 175mg/m² + Bevacizumab 15mg/kg q21j",
+      "Pembrolizumab 200mg q3s + Cisplatine/Carboplatine + Paclitaxel ± Bevacizumab si PD-L1 CPS ≥1",
+      "Cisplatine 50mg/m² + Topotecan 0.75mg/m² J1-J3 ± Bevacizumab si CI paclitaxel"
+    ],
+    "contexte_marocain": "Le Bevacizumab a l'AMM au Maroc dans cette indication. Le Pembrolizumab est accessible selon les centres.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer col utérin",
+      "métastatique",
+      "Pembrolizumab",
+      "Bevacizumab",
+      "Cisplatine",
+      "Keynote-826",
+      "PD-L1"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si le cancer du col utérin revient ou s'est propagé au-delà du bassin (métastases), on utilise une chimiothérapie. On peut y ajouter du Bevacizumab et, si la tumeur a un certain marqueur (PD-L1), de l'immunothérapie (Pembrolizumab).",
+    "questions_possibles": [
+      "Comment traite-t-on un cancer du col utérin qui a donné des métastases ?",
+      "Quel est le rôle de l'immunothérapie dans le cancer du col utérin avancé ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_011",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Maladie localisée",
+    "titre": "Traitement adjuvant du cancer colique localisé",
+    "contenu": "La chimiothérapie adjuvante est recommandée pour les stades III (N+) et les stades II à haut risque. L'association FOLFOX4 ou XELOX pendant 6 mois est le standard en adjuvant pour les cancers du côlon de stade III. Pour les cancers du rectum localement avancé, la radiochimiothérapie néo-adjuvante (5FU ou Capécitabine + radiothérapie) est le standard avant chirurgie.",
+    "protocoles": [
+      "FOLFOX4 : Oxaliplatine 85mg/m² J1 + Leucovorin 200mg/m² J1-J2 + 5FU 400mg/m² bolus J1-J2 + 5FU 600mg/m² perfusion 22h J1-J2 q14j (12 cycles)",
+      "XELOX : Oxaliplatine 130mg/m² J1 + Capécitabine 1000mg/m² x2/j J1-J14 q21j (8 cycles)",
+      "LV5FU2 : Leucovorin 200mg/m² J1-J2 + 5FU 400mg/m² bolus J1-J2 + 5FU 600mg/m² perf 22h J1-J2 q14j (stade II sans facteur risque ou CI oxaliplatine)",
+      "Radiochimiothérapie rectum (néo-adjuvant) : 5FU 350mg/m²/j + Leucovorin 20mg/m²/j J1-J5 S1 et S5 ou Capécitabine 825mg/m² x2/j les jours de radiothérapie"
+    ],
+    "contexte_marocain": "FOLFOX et XELOX sont les standards disponibles dans les centres marocains.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer colorectal",
+      "adjuvant",
+      "FOLFOX",
+      "XELOX",
+      "Oxaliplatine",
+      "stade III",
+      "radiochimiothérapie rectum"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Après l'opération d'un cancer du côlon qui a touché les ganglions (stade III), on donne une chimiothérapie (FOLFOX ou XELOX) pendant 6 mois pour éviter une récidive. Pour le cancer du rectum, on fait souvent radiothérapie + chimio avant l'opération.",
+    "questions_possibles": [
+      "Quel traitement après l'opération pour un cancer du côlon avec atteinte des ganglions ?",
+      "Pourquoi fait-on de la radiothérapie avant l'opération pour un cancer du rectum ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_012",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Maladie métastatique - 1ère ligne",
+    "titre": "Traitement du cancer colorectal métastatique - 1ère ligne",
+    "contenu": "Le traitement du cancer colorectal métastatique est guidé par le statut moléculaire (RAS, BRAF, MSI/MMR, HER2). Les schémas à base d'Oxaliplatine (FOLFOX, XELOX) ou d'Irinotécan (FOLFIRI) associés aux thérapies ciblées (bevacizumab, cetuximab ou panitumumab si RAS sauvage) sont les standards. En cas de statut MSI-H/dMMR, le pembrolizumab en monothérapie est le standard de première ligne (étude Keynote-177). En cas de mutation BRAF V600E, l'association encorafenib + binimetinib + cetuximab est une option en 2ème ligne.",
+    "protocoles": [
+      "FOLFOX4 ou mFOLFOX6 +/- Bevacizumab 5mg/kg q14j ou Cetuximab 400mg/m² puis 250mg/m² hebdomadaire (si RAS sauvage)",
+      "FOLFIRI +/- Bevacizumab 5mg/kg q14j ou Cetuximab 400mg/m² puis 250mg/m² hebdo (si RAS sauvage)",
+      "XELOX +/- Bevacizumab 7.5mg/kg q21j",
+      "Pembrolizumab 200mg q3s (si MSI-H/dMMR, 1ère ligne)",
+      "FOLFOXIRI + Bevacizumab 5mg/kg q14j (pour patients fit, haut volume tumoral)"
+    ],
+    "contexte_marocain": "Le Bevacizumab, Cetuximab et Pembrolizumab ont l'AMM au Maroc dans cette indication.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer colorectal",
+      "métastatique",
+      "FOLFIRI",
+      "FOLFOX",
+      "Bevacizumab",
+      "Cetuximab",
+      "MSI-H",
+      "RAS",
+      "BRAF"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer colorectal métastatique, on commence par une chimiothérapie (FOLFOX ou FOLFIRI). Selon les analyses de la tumeur (statut RAS, MSI), on peut y ajouter des thérapies ciblées comme le Bevacizumab ou le Cetuximab. Si la tumeur a une anomalie MSI, l'immunothérapie (Pembrolizumab) est très efficace.",
+    "questions_possibles": [
+      "Quel est le traitement de première ligne pour un cancer colorectal métastatique ?",
+      "Quand utilise-t-on le Bevacizumab dans le cancer colorectal ?",
+      "Pourquoi faut-il faire des tests moléculaires avant de traiter un cancer colorectal métastatique ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_013",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Stade localisé - Péri-opératoire",
+    "titre": "Traitement péri-opératoire du cancer de l'estomac",
+    "contenu": "La chimiothérapie péri-opératoire est le standard pour les tumeurs résécables de stade II et III. Le protocole FLOT (5FU + Leucovorin + Oxaliplatine + Docetaxel) a démontré sa supériorité sur l'ECF/ECX en termes de survie globale et survie sans progression dans l'essai de phase III FLOT4. Il est devenu le nouveau standard en péri-opératoire pour les cancers gastriques résécables.",
+    "protocoles": [
+      "FLOT : 5FU 2600mg/m² en perfusion de 24h + Leucovorin 200mg/m² + Oxaliplatine 85mg/m² + Docetaxel 50mg/m² J1 q14j (4 cycles pré-op + 4 cycles post-op)",
+      "ECF : Epirubicine 50mg/m² J1 + Cisplatine 60mg/m² J1 + 5FU 200mg/m²/j perfusion continue J1-J21 q21j (3 cycles pré-op + 3 cycles post-op)",
+      "ECX : Epirubicine 50mg/m² J1 + Cisplatine 60mg/m² J1 + Capécitabine 625mg/m² x2/j J1-J21 q21j (3 cycles pré + 3 cycles post)"
+    ],
+    "contexte_marocain": "Le FLOT est recommandé comme nouveau standard. Les protocoles ECF/ECX sont également disponibles.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer estomac",
+      "gastrique",
+      "FLOT",
+      "ECF",
+      "péri-opératoire",
+      "Docetaxel",
+      "Oxaliplatine",
+      "résécable"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Avant et après l'opération d'un cancer de l'estomac, on donne de la chimiothérapie. Le nouveau protocole standard s'appelle FLOT (5FU, Oxaliplatine, Docetaxel).",
+    "questions_possibles": [
+      "Pourquoi fait-on de la chimiothérapie avant et après l'opération pour un cancer de l'estomac ?",
+      "Qu'est-ce que le protocole FLOT pour le cancer de l'estomac ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_014",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Stade métastatique - 1ère ligne",
+    "titre": "Traitement du cancer gastrique avancé/métastatique - 1ère ligne",
+    "contenu": "La 1ère ligne repose sur un doublet ou triplet de chimiothérapie. Le statut HER2 doit être évalué systématiquement car le Trastuzumab est indiqué en combinaison avec la chimiothérapie si HER2 positif (étude ToGA). L'immunothérapie (Nivolumab ou Pembrolizumab) est intégrée en 1ère ligne pour les tumeurs avec expression PD-L1 élevée. Le Nivolumab + chimiothérapie a amélioré la survie globale dans l'étude CheckMate-649.",
+    "protocoles": [
+      "Cisplatine 80mg/m² J1 + Capécitabine 1000mg/m² x2/j J1-J14 q21j +/- Trastuzumab 8mg/kg puis 6mg/kg q21j (si HER2+)",
+      "FOLFOX : Oxaliplatine 85mg/m² + Leucovorin 400mg/m² + 5FU 400mg/m² bolus + 5FU 2400mg/m² 46h q14j +/- Trastuzumab (si HER2+)",
+      "Nivolumab 360mg q3s + XELOX ou FOLFOX (si CPS ≥5)",
+      "Pembrolizumab 200mg q3s + Cisplatine + 5FU ou Capécitabine (si CPS ≥1)",
+      "Docetaxel 75mg/m² + Cisplatine 75mg/m² + 5FU 750mg/m²/j x5j q21j (DCF)"
+    ],
+    "contexte_marocain": "Le Trastuzumab a l'AMM au Maroc pour les cancers gastriques HER2+. Le Nivolumab et Pembrolizumab sont accessibles dans certains centres.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer gastrique",
+      "métastatique",
+      "HER2",
+      "Trastuzumab",
+      "Nivolumab",
+      "Pembrolizumab",
+      "ToGA",
+      "CheckMate-649",
+      "PD-L1"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer de l'estomac métastatique, on donne une chimiothérapie. Si la tumeur a une anomalie appelée HER2, on y ajoute un traitement ciblé (Trastuzumab). Si elle a un fort marqueur PD-L1, on y ajoute de l'immunothérapie (Nivolumab).",
+    "questions_possibles": [
+      "Quels traitements pour un cancer de l'estomac avancé ou métastatique ?",
+      "Quand utilise-t-on le Trastuzumab pour le cancer gastrique ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_015",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Stade localisé - Adjuvant",
+    "titre": "Traitement adjuvant du cancer du pancréas résécable",
+    "contenu": "La chimiothérapie adjuvante améliore la survie après résection d'un adénocarcinome pancréatique. Le protocole FOLFIRINOX modifié est devenu le nouveau standard en adjuvant pour les patients en bon état général (étude PRODIGE 24), démontrant une survie médiane de 54,4 mois versus 35 mois avec la gemcitabine seule. La gemcitabine + Capécitabine reste une alternative pour les patients ne pouvant tolérer le FOLFIRINOX.",
+    "protocoles": [
+      "mFOLFIRINOX modifié : Oxaliplatine 85mg/m² + Irinotécan 150mg/m² + Leucovorin 400mg/m² + 5FU 2400mg/m² 46h q14j (12 cycles)",
+      "Gemcitabine 1000mg/m² J1, J8, J15 q28j (6 cycles) + Capécitabine 1660mg/m²/j J1-J21 q28j",
+      "Gemcitabine 1000mg/m² J1, J8, J15 q28j (6 cycles) si CI aux autres régimes"
+    ],
+    "contexte_marocain": "Le mFOLFIRINOX est recommandé pour les patients PS 0-1. La gemcitabine est largement disponible au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer pancréas",
+      "adjuvant",
+      "FOLFIRINOX",
+      "Gemcitabine",
+      "Capécitabine",
+      "PRODIGE 24",
+      "résection"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Après l'opération d'un cancer du pancréas, une chimiothérapie (FOLFIRINOX ou Gemcitabine + Capécitabine) est essentielle pour éviter la récidive et améliorer la survie.",
+    "questions_possibles": [
+      "Quel traitement après l'opération pour un cancer du pancréas ?",
+      "Pourquoi faire de la chimiothérapie après une chirurgie pancréatique ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_016",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Stade métastatique - 1ère ligne",
+    "titre": "Traitement du cancer du pancréas métastatique - 1ère ligne",
+    "contenu": "Le FOLFIRINOX est le standard de 1ère ligne chez les patients en bon état général (PS 0-1, bilirubine < 1.5N). Le Nab-paclitaxel + Gemcitabine est une alternative pour les patients moins robustes. La gemcitabine seule reste une option pour les patients fragiles. L'immunothérapie n'a pas démontré de bénéfice en dehors des tumeurs MSI-H/dMMR (très rares dans le pancréas).",
+    "protocoles": [
+      "FOLFIRINOX : Oxaliplatine 85mg/m² + Irinotécan 180mg/m² + Leucovorin 400mg/m² + 5FU 400mg/m² bolus + 5FU 2400mg/m² 46h q14j",
+      "Nab-paclitaxel 125mg/m² J1, J8, J15 + Gemcitabine 1000mg/m² J1, J8, J15 q28j",
+      "Gemcitabine 1000mg/m² J1, J8, J15 q28j + Erlotinib 100mg/j per os",
+      "Gemcitabine 1000mg/m² J1, J8, J15 q28j (patients fragiles)"
+    ],
+    "contexte_marocain": "FOLFIRINOX et Gemcitabine sont disponibles au Maroc. Le Nab-paclitaxel a l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer pancréas",
+      "métastatique",
+      "FOLFIRINOX",
+      "Gemcitabine",
+      "Nab-paclitaxel",
+      "1ère ligne"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "En cas de cancer du pancréas métastatique, on utilise la chimiothérapie. Le FOLFIRINOX est le plus puissant. Si le patient est plus fragile, on utilise Gemcitabine + Nab-paclitaxel, ou Gemcitabine seule.",
+    "questions_possibles": [
+      "Quel est le traitement de première ligne pour un cancer du pancréas métastatique ?",
+      "Chimiothérapie pour cancer du pancréas : quelle est la meilleure option ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_017",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "CPNPC - Maladie localisée",
+    "titre": "Traitement du cancer pulmonaire non à petites cellules (CPNPC) localisé",
+    "contenu": "Pour les stades opérables (I-II), la chirurgie est le traitement de référence suivie d'une chimiothérapie adjuvante à base de platine (4 cycles) pour les stades IB > 4cm, II et IIIA. Pour les stades III non résécables, la radio-chimiothérapie concomitante est le standard, suivi du Durvalumab en consolidation pendant 1 an (étude PACIFIC). La chimiothérapie adjuvante à base de platine réduit le risque de récidive et améliore la survie globale (méta-analyse LACE).",
+    "protocoles": [
+      "Vinorelbine 25-30mg/m² J1, J8 + Cisplatine 75-80mg/m² J1 q21j (4 cycles) - adjuvant",
+      "Pemetrexed 500mg/m² J1 + Cisplatine 75mg/m² J1 q21j (4 cycles) - adjuvant non épidermoïde",
+      "Paclitaxel 200mg/m² + Carboplatine AUC6 q21j (4 cycles) - adjuvant",
+      "Etoposide 100mg/m² J1-J3 + Cisplatine 80mg/m² J1 q21j - radio-chimiothérapie concomitante stade III",
+      "Durvalumab 10mg/kg q2s x12 mois - consolidation après radiochimiothérapie (si pas de progression)"
+    ],
+    "contexte_marocain": "La chirurgie thoracique est disponible dans les CHU marocains. Le Durvalumab est accessible dans certains centres.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "CPNPC",
+      "cancer poumon",
+      "adjuvant",
+      "Cisplatine",
+      "Durvalumab",
+      "radiochimiothérapie",
+      "stade III",
+      "PACIFIC"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour les cancers du poumon opérables, on opère et on donne parfois de la chimiothérapie après. Pour les tumeurs trop grosses pour être opérées d'emblée (stade III), on fait radio-chimiothérapie, suivie d'un an d'immunothérapie (Durvalumab) pour consolider les résultats.",
+    "questions_possibles": [
+      "Quel traitement pour un cancer du poumon non à petites cellules localisé ?",
+      "Qu'est-ce que le traitement de consolidation par Durvalumab dans le cancer du poumon ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_018",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "CPNPC - Maladie métastatique sans driver oncogénique",
+    "titre": "Traitement du CPNPC métastatique sans driver oncogénique",
+    "contenu": "Le bilan moléculaire complet est indispensable avant tout traitement (EGFR, ALK, ROS1, BRAF, MET, RET, KRAS, NTRK, HER2, TMB, PD-L1). En l'absence de driver oncogénique, l'immunothérapie seule (Pembrolizumab si PD-L1 ≥50%) ou en association à la chimiothérapie est le standard. La combinaison Pembrolizumab + chimiothérapie est recommandée quel que soit l'expression de PD-L1 (études Keynote-189 pour non épidermoïde et Keynote-407 pour épidermoïde).",
+    "protocoles": [
+      "Pembrolizumab 200mg q3s en monothérapie (si PD-L1 ≥50%, 1ère ligne)",
+      "Pembrolizumab 200mg q3s + Pemetrexed 500mg/m² + Carboplatine AUC5 q3s puis Pembrolizumab + Pemetrexed en maintenance (non épidermoïde)",
+      "Pembrolizumab 200mg q3s + Paclitaxel 200mg/m² + Carboplatine AUC6 q3s (épidermoïde)",
+      "Nivolumab 3mg/kg q2s + Ipilimumab 1mg/kg q6s (si TMB-H ≥10 mut/Mb)",
+      "Atézolizumab + Bevacizumab + Paclitaxel + Carboplatine - IMpower150 (non épidermoïde)"
+    ],
+    "contexte_marocain": "Le test PD-L1, EGFR, ALK est disponible à l'INO et dans les laboratoires de pathologie spécialisés au Maroc. Le Pembrolizumab et le Nivolumab ont l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "CPNPC",
+      "métastatique",
+      "Pembrolizumab",
+      "PD-L1",
+      "immunothérapie",
+      "Nivolumab",
+      "Ipilimumab",
+      "non épidermoïde",
+      "épidermoïde"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si le cancer du poumon n'a pas d'anomalie génétique particulière, le traitement repose sur l'immunothérapie seule (si un marqueur appelé PD-L1 est très élevé) ou l'immunothérapie associée à la chimiothérapie. Le choix dépend du score PD-L1.",
+    "questions_possibles": [
+      "Comment traite-t-on un cancer du poumon métastatique sans anomalie génétique ?",
+      "Quand utilise-t-on l'immunothérapie seule pour le cancer du poumon ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_019",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "CPNPC - Avec mutation EGFR",
+    "titre": "Traitement du CPNPC métastatique avec mutation EGFR",
+    "contenu": "En cas de mutation de l'EGFR (mutations communes : exon 19 délétion, exon 21 L858R), l'Osimertinib 80mg/j est le traitement standard de 1ère ligne (étude FLAURA). Les options alternatives incluent le Géfitinib, l'Erlotinib ou l'Afatinib. En 2ème ligne après progression sous TKI de 1ère génération, si la mutation T790M est positive, l'Osimertinib est le standard. Pour les mutations rares de l'EGFR (en dehors des insertions exon 20), l'Afatinib ou l'Osimertinib sont recommandés.",
+    "protocoles": [
+      "Osimertinib 80mg/j per os - 1ère ligne standard",
+      "Gefitinib 250mg/j per os - option 1ère ligne",
+      "Erlotinib 150mg/j per os - option 1ère ligne",
+      "Afatinib 40mg/j per os - option 1ère ligne (mutations communes et rares sauf insertions exon 20)",
+      "Erlotinib 150mg/j + Bevacizumab 15mg/kg q3s - option 1ère ligne non épidermoïde",
+      "Osimertinib 80mg/j - 2ème ligne si mutation T790M positive",
+      "Doublet à base de platine - 2ème ligne après progression Osimertinib ou si T790M négative"
+    ],
+    "contexte_marocain": "L'Osimertinib, le Gefitinib et l'Erlotinib ont l'AMM au Maroc. Le test EGFR est disponible à l'INO et dans les CHU.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "CPNPC",
+      "EGFR",
+      "Osimertinib",
+      "Gefitinib",
+      "Erlotinib",
+      "Afatinib",
+      "T790M",
+      "FLAURA",
+      "TKI"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si le cancer du poumon a une mutation de l'EGFR, on utilise non pas de la chimiothérapie mais des comprimés (thérapie ciblée). Le plus efficace aujourd'hui s'appelle Osimertinib (Tagrisso).",
+    "questions_possibles": [
+      "Quel est le traitement ciblé pour un cancer du poumon avec mutation EGFR ?",
+      "Qu'est-ce que l'Osimertinib et comment l'utilise-t-on ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_020",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "CPNPC - Avec translocation ALK",
+    "titre": "Traitement du CPNPC métastatique avec translocation ALK",
+    "contenu": "En cas de translocation ALK, la stratégie thérapeutique repose sur une séquence de TKI ALK. L'Alectinib 600mg deux fois par jour, le Lorlatinib 100mg par jour ou le Brigatinib sont les options préférables en 1ère ligne. Le Ceritinib et le Crizotinib sont des alternatives. En 2ème ligne, le traitement dépend du TKI ALK reçu en 1ère ligne.",
+    "protocoles": [
+      "Alectinib 600mg x2/j per os - option préférée 1ère ligne",
+      "Lorlatinib 100mg x1/j per os - option préférée 1ère ligne",
+      "Brigatinib 90mg x1/j 7j puis 180mg x1/j - option préférée 1ère ligne",
+      "Ceritinib 750mg/j per os - alternative 1ère ligne",
+      "Crizotinib 250mg x2/j per os - alternative 1ère ligne",
+      "Doublet à base de platine ou quadrithérapie Pacli-Carbo-Bevacizumab-Atezolizumab - 2ème ligne après Lorlatinib"
+    ],
+    "contexte_marocain": "L'Alectinib, le Crizotinib et le Ceritinib ont l'AMM au Maroc. Le Lorlatinib et le Brigatinib n'ont pas encore l'AMM au Maroc mais sont indiqués scientifiquement.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "CPNPC",
+      "ALK",
+      "Alectinib",
+      "Lorlatinib",
+      "Brigatinib",
+      "Crizotinib",
+      "Ceritinib",
+      "TKI",
+      "translocation"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si le cancer du poumon a une anomalie du gène ALK, on le traite avec des comprimés (thérapie ciblée). Le médiament de choix aujourd'hui est l'Alectinib (Alecensa).",
+    "questions_possibles": [
+      "Cancer du poumon avec mutation ALK : quel est le traitement le plus efficace ?",
+      "Qu'est-ce que l'Alectinib et comment agit-il ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_021",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Cancer à petites cellules (CPC)",
+    "titre": "Traitement du cancer pulmonaire à petites cellules (CPC)",
+    "contenu": "La chimiothérapie des CPC permet une augmentation très importante de la survie médiane. Le doublet étoposide-cisplatine est le traitement de référence. L'ajout de l'Atézolizumab au doublet étoposide-platine améliore la survie globale (étude IMpower-133). L'étude CASPIAN (platine-Etoposide + durvalumab) a également démontré un bénéfice en survie globale. Pour les formes localisées (stades I-III), la radiochimiothérapie concomitante est le standard. Les patients en réponse complète < 70 ans bénéficient d'une irradiation cérébrale prophylactique (ICP).",
+    "protocoles": [
+      "Carboplatine AUC5 J1 + Etoposide 100mg/m² J1-J3 + Atézolizumab 1200mg J1 q3s - 4 cycles puis maintenance Atézolizumab q3s (PS 0-1)",
+      "Cisplatine 80-100mg/m² J1 + Etoposide 80-120mg/m² J1-J3 q3s - 6 cycles (forme étendue)",
+      "Cisplatine 80-100mg/m² J1 + Etoposide 80-120mg/m² J1-J3 q3s - 4 cycles + RT thoracique (forme localisée)",
+      "Topotecan 1.5mg/m² J1-J5 q21j - 2ème ligne si sensible",
+      "CAV : Cyclophosphamide 1000mg/m² + Adriamycine 50mg/m² + Vincristine 1.4mg/m² - 2ème ligne"
+    ],
+    "contexte_marocain": "Le doublet cisplatine-étoposide est largement disponible au Maroc. L'Atézolizumab a l'AMM au Maroc dans cette indication. Le Durvalumab est indiqué scientifiquement mais n'a pas encore l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "CPC",
+      "cancer petites cellules",
+      "Etoposide",
+      "Cisplatine",
+      "Atézolizumab",
+      "IMpower-133",
+      "ICP",
+      "radiochimiothérapie"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le cancer du poumon à petites cellules est agressif. Le traitement de base est une chimiothérapie (Etoposide + Cisplatine). On y ajoute aujourd'hui un médicament d'immunothérapie (Atézolizumab), ce qui améliore la survie.",
+    "questions_possibles": [
+      "Quel est le traitement pour un cancer du poumon à petites cellules (CPC) ?",
+      "Pourquoi ajoute-t-on l'Atézolizumab dans le CPC ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_022",
+    "categorie": "Tumeurs ORL",
+    "sous_categorie": "UCNT du cavum - Maladie localisée",
+    "titre": "Traitement de l'UCNT du cavum localisé",
+    "contenu": "L'UCNT (Undifferentiated Carcinoma of Nasopharyngeal Type) ou cancer du nasopharynx est plus fréquent au Maghreb. La radiochimiothérapie concomitante est le standard pour les stades localement avancés (II-IVB), basée sur les données de l'étude INT 0099. Le Cisplatine hebdomadaire ou trihebdomadaire est l'agent de référence. La chimiothérapie d'induction à base de TPF (Docetaxel-Cisplatine-5FU) peut être proposée avant la radiochimiothérapie pour les stades IIB-IVA.",
+    "protocoles": [
+      "Induction : TPF : Docetaxel 75mg/m² J1 + Cisplatine 75mg/m² J1 + 5FU 750mg/m²/j J1-J5 q21j (3 cycles)",
+      "Radiochimiothérapie concomitante : Cisplatine 40mg/m² hebdomadaire ou 100mg/m² J1, J22, J43 + RT 70 Gy",
+      "Adjuvant : Cisplatine 80mg/m² J1 + 5FU 1000mg/m²/j J1-J4 q4s (3 cycles post-RCT)"
+    ],
+    "contexte_marocain": "Le cancer du nasopharynx est une pathologie relativement fréquente au Maroc, notamment au nord du pays. L'INO de Rabat et les CHU assurent sa prise en charge.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "UCNT",
+      "cavum",
+      "nasopharynx",
+      "radiochimiothérapie",
+      "Cisplatine",
+      "TPF",
+      "induction",
+      "INT 0099",
+      "Maghreb"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le cancer du cavum (gorge profonde) est traité par radiothérapie associée à une chimiothérapie (Cisplatine). Pour les stades plus avancés, on peut commencer par une chimiothérapie d'induction (TPF).",
+    "questions_possibles": [
+      "Comment traite-t-on un cancer du cavum (nasopharynx) au Maroc ?",
+      "Qu'est-ce que le protocole TPF pour le cancer du cavum ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_023",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Maladie métastatique hormono-sensible",
+    "titre": "Traitement du cancer de la prostate métastatique hormono-sensible",
+    "contenu": "La castration (chirurgicale ou chimique) est le socle du traitement du cancer de la prostate métastatique. L'association d'une nouvelle hormonothérapie (Abiratérone, Enzalutamide, Apalutamide, Darolutamide) ou de la chimiothérapie (Docetaxel) à la castration améliore significativement la survie globale. La triple combinaison (castration + Docetaxel + Darolutamide) a montré un bénéfice supplémentaire (étude ARASENS). Le choix entre ces approches dépend du volume métastatique, de l'état général et des préférences du patient.",
+    "protocoles": [
+      "Castration médicale : Agonistes LHRH (Leuproréline, Gosséréline) ou Antagonistes (Dégarelix) + Abiratérone 1000mg/j + Prednisone 5mg x2/j",
+      "Castration + Enzalutamide 160mg/j",
+      "Castration + Apalutamide 240mg/j",
+      "Castration + Docetaxel 75mg/m² q3s (6 cycles) + Prednisone 5mg x2/j",
+      "Castration + Docetaxel + Darolutamide 600mg x2/j (3 ans) - ARASENS"
+    ],
+    "contexte_marocain": "Les analogues LHRH et l'Abiratérone sont disponibles au Maroc. L'Enzalutamide et l'Apalutamide ont l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer prostate",
+      "métastatique",
+      "hormono-sensible",
+      "Abiratérone",
+      "Enzalutamide",
+      "Docetaxel",
+      "castration",
+      "ARASENS"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "On bloque la testostérone (castration chimique) et on y ajoute un médicament hormonal (Abiratérone, Enzalutamide) ou de la chimiothérapie (Docetaxel). Cette combinaison est bien plus efficace que la castration seule.",
+    "questions_possibles": [
+      "Quel est le traitement de référence pour un cancer de la prostate métastatique sensible aux hormones ?",
+      "Qu'est-ce que la castration médicale et comment l'associe-t-on à d'autres traitements ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_024",
+    "categorie": "Cancer du rein",
+    "sous_categorie": "Maladie métastatique - 1ère ligne",
+    "titre": "Traitement du cancer du rein à cellules claires métastatique - 1ère ligne",
+    "contenu": "La prise en charge du cancer du rein métastatique s'est transformée avec l'avènement de l'immunothérapie et des combinaisons TKI-immunothérapie. Selon la classification pronostique IMDC, les traitements standards de 1ère ligne sont: pour les risques intermédiaire/mauvais, le Nivolumab + Ipilimumab ou les associations anti-PD1/anti-VEGFR (Pembrolizumab + Axitinib, Nivolumab + Cabozantinib, Pembrolizumab + Lenvatinib). Pour le risque favorable, ces mêmes combinaisons sont standards avec une option pour le Sunitinib ou le Pazopanib.",
+    "protocoles": [
+      "Pembrolizumab 200mg q3s + Axitinib 5mg x2/j - catégorie 1 tous risques",
+      "Nivolumab 3mg/kg q2s + Cabozantinib 40mg/j - catégorie 1 tous risques",
+      "Pembrolizumab 200mg q3s + Lenvatinib 20mg/j - catégorie 1 tous risques",
+      "Nivolumab 240mg q2s + Ipilimumab 1mg/kg q6s - risques intermédiaire/mauvais",
+      "Sunitinib 50mg/j 4 semaines sur 6 - option tous risques",
+      "Pazopanib 800mg/j - option tous risques"
+    ],
+    "contexte_marocain": "Le Sunitinib et le Pazopanib ont l'AMM au Maroc. Le Nivolumab et le Pembrolizumab sont accessibles dans certains centres spécialisés.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer rein",
+      "cellules claires",
+      "métastatique",
+      "IMDC",
+      "Sunitinib",
+      "Nivolumab",
+      "Pembrolizumab",
+      "Ipilimumab",
+      "TKI",
+      "immunothérapie"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le traitement du cancer du rein métastatique a beaucoup évolué. On utilise maintenant des combinaisons d'immunothérapie (Nivolumab, Pembrolizumab) avec des médicaments anti-angiogéniques (Axitinib, Cabozantinib).",
+    "questions_possibles": [
+      "Quels sont les nouveaux traitements standards pour un cancer du rein métastatique ?",
+      "Comment choisit-on entre immunothérapie et thérapie ciblée pour le cancer du rein ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_025",
+    "categorie": "Mélanome",
+    "sous_categorie": "Stade avancé/métastatique",
+    "titre": "Traitement du mélanome avancé ou métastatique",
+    "contenu": "Le traitement du mélanome avancé est guidé par le statut mutationnel BRAF. Si mutation BRAF V600E/K, la thérapie ciblée (Dabrafénib + Tramétinib ou Vémurafénib + Cobimétinib) ou l'immunothérapie (Nivolumab + Ipilimumab, Pembrolizumab, Nivolumab) peuvent être proposées. En l'absence de mutation BRAF, l'immunothérapie est le traitement standard. La combinaison Nivolumab + Ipilimumab donne les meilleurs taux de réponse mais est plus toxique.",
+    "protocoles": [
+      "Dabrafénib 150mg x2/j + Tramétinib 2mg x1/j (si BRAF V600E/K muté)",
+      "Vémurafénib 960mg x2/j + Cobimétinib 60mg x1/j J1-J21 q28j (si BRAF V600E/K muté)",
+      "Nivolumab 240mg q2s ou 480mg q4s (wild-type ou muté BRAF)",
+      "Pembrolizumab 200mg q3s (wild-type ou muté BRAF)",
+      "Nivolumab 1mg/kg q3s + Ipilimumab 3mg/kg q3s - 4 cycles puis Nivolumab seul (wild-type ou muté BRAF)"
+    ],
+    "contexte_marocain": "Le test BRAF est disponible dans les laboratoires de pathologie spécialisés marocains. Le Pembrolizumab et le Nivolumab ont l'AMM au Maroc pour le mélanome.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "mélanome",
+      "BRAF V600E",
+      "Dabrafénib",
+      "Tramétinib",
+      "Nivolumab",
+      "Ipilimumab",
+      "Pembrolizumab",
+      "immunothérapie",
+      "thérapie ciblée"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un mélanome avancé, on a le choix entre l'immunothérapie (qui réveille les défenses) et la thérapie ciblée (pilules ciblant la mutation BRAF). Le choix dépend de l'analyse de la tumeur.",
+    "questions_possibles": [
+      "Comment traite-t-on un mélanome avancé ou métastatique ?",
+      "Quelle est la différence entre l'immunothérapie et la thérapie ciblée pour le mélanome ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_026",
+    "categorie": "Tumeurs cérébrales",
+    "sous_categorie": "Glioblastome (grade IV)",
+    "titre": "Traitement du glioblastome (grade IV)",
+    "contenu": "Le traitement standard du glioblastome inclut une chirurgie complète, une radiochimiothérapie associée au Temozolomide (témoradiation selon protocole Stupp) et six cycles mensuels de Temozolomide adjuvants. Ce schéma a prouvé sa supériorité par rapport à une radiothérapie seule, avec un gain de survie médiane de 2,5 mois et une diminution relative du risque de décès. Les patients avec méthylation du promoteur MGMT bénéficient davantage de la chimiothérapie.",
+    "protocoles": [
+      "Radiochimiothérapie (Stupp) : RT 60 Gy + Temozolomide 75mg/m²/j pendant toute la durée d'irradiation",
+      "Adjuvant : 6 cycles de Temozolomide q28j : 150mg/m²/j x 5j (1er cycle) puis 200mg/m²/j x 5j (cycles suivants)",
+      "En rechute : Temozolomide 150-200mg/m²/j J1-J5 q28j (standard dose)",
+      "En rechute : Bevacizumab 10mg/kg q14j",
+      "En rechute : Bevacizumab 10mg/kg q14j + Irinotécan 125mg/m² q14j"
+    ],
+    "contexte_marocain": "Le protocole de Stupp est le standard disponible dans les centres de neurochirurgie et d'oncologie marocains. Le Temozolomide et le Bevacizumab sont disponibles.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "glioblastome",
+      "grade IV",
+      "Temozolomide",
+      "Bevacizumab",
+      "MGMT",
+      "radiochimiothérapie",
+      "Stupp",
+      "gliome"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le glioblastome est une tumeur du cerveau très agressive. Après l'opération, on fait de la radiothérapie avec un médicament (Temozolomide) puis on continue le Temozolomide seul pendant 6 mois.",
+    "questions_possibles": [
+      "Quel est le traitement standard du glioblastome après la chirurgie ?",
+      "Qu'est-ce que le protocole de Stupp pour le glioblastome ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_027",
+    "categorie": "Soins de support",
+    "sous_categorie": "Gestion des nausées et vomissements induits par la chimiothérapie",
+    "titre": "Prévention et traitement des vomissements induits par la chimiothérapie (NVIC)",
+    "contenu": "Les nausées et vomissements induits par la chimiothérapie (NVIC) sont classifiés selon le potentiel émétisant des agents. Le Cisplatine, la Doxorubicine à haute dose et les schémas AC sont hautement émétisants. La prophylaxie des NVIC repose sur une combinaison anti-5HT3, corticostéroïdes et antagonistes des récepteurs NK1 (Aprépitant) pour les chimiothérapies hautement émétisantes. L'Olanzapine est une option additionnelle efficace.",
+    "protocoles": [
+      "Potentiel émétisant haut (ex: Cisplatine) : Ondansétron 8-16mg IV + Dexaméthasone 12mg J1 + Aprépitant 125mg J1 puis 80mg J2-J3",
+      "Potentiel émétisant modéré (ex: FOLFOX) : Ondansétron 8mg IV + Dexaméthasone 8-12mg J1",
+      "Potentiel émétisant faible : Ondansétron 8mg IV ou Dexaméthasone seule",
+      "Olanzapine 5-10mg/j J1-J4 en complément des protocoles standards pour chimio hautement émétisante",
+      "NVIC retardés : Dexaméthasone 8mg x2/j J2-J4 + Aprépitant 80mg J2-J3"
+    ],
+    "contexte_marocain": "Les anti-5HT3 (Ondansétron, Granisétron) et les corticoïdes sont largement disponibles au Maroc. L'Aprépitant est disponible dans les principaux centres d'oncologie.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "nausées",
+      "vomissements",
+      "NVIC",
+      "Ondansétron",
+      "Aprépitant",
+      "Dexaméthasone",
+      "Olanzapine",
+      "soins de support",
+      "anti-5HT3",
+      "NK1"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour éviter les nausées et vomissements de la chimiothérapie, on donne des médicaments (Ondansétron, cortisone, Aprépitant) avant et après la perfusion. Le traitement dépend du potentiel émétisant de la chimio.",
+    "questions_possibles": [
+      "Comment prévenir les nausées et vomissements pendant une chimiothérapie ?",
+      "Quel médicament prend-on avant une chimiothérapie très nauséante ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_028",
+    "categorie": "Soins de support",
+    "sous_categorie": "Traitement des métastases osseuses",
+    "titre": "Prise en charge des métastases osseuses en oncologie",
+    "contenu": "Les métastases osseuses sont fréquentes dans les cancers du sein, de la prostate, du poumon et du rein. Les biphosphonates (Acide zolédronique) et les anti-RANK-L (Dénosumab) réduisent le risque d'événements osseux (fractures, compressions médullaires, hypercalcémie). L'Acide zolédronique est le biphosphonate de référence. Le Dénosumab a montré sa supériorité sur l'Acide zolédronique en termes de prévention des événements osseux dans certains cancers.",
+    "protocoles": [
+      "Acide zolédronique 4mg IV en 15 min q4s (si clairance créatinine > 30 ml/min)",
+      "Dénosumab 120mg SC q4s",
+      "Hypercalcémie maligne : Acide zolédronique 4mg IV en 15-30 min (dose unique) + hydratation IV + Furosémide",
+      "Pamidronate 90mg IV en 2h q4s (alternative si CI à l'Acide zolédronique)"
+    ],
+    "contexte_marocain": "L'Acide zolédronique est disponible et remboursé dans la majorité des centres oncologiques marocains. Le Dénosumab est disponible mais son accès est plus limité.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "métastases osseuses",
+      "Acide zolédronique",
+      "Dénosumab",
+      "biphosphonates",
+      "événements osseux",
+      "hypercalcémie",
+      "RANK-L"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour les cancers qui se sont propagés aux os, on donne des traitements (Acide Zolédronique ou Dénosumab) par perfusion ou injection tous les mois. Ils diminuent les risques de fracture et de douleur.",
+    "questions_possibles": [
+      "Comment traite-t-on les métastases osseuses d'un cancer ?",
+      "Quelle est la différence entre l'Acide Zolédronique et le Dénosumab ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_029",
+    "categorie": "Soins de support",
+    "sous_categorie": "Facteurs de croissance granulocytaires (G-CSF)",
+    "titre": "Utilisation des facteurs de croissance granulocytaires (G-CSF) en oncologie",
+    "contenu": "Les G-CSF (Filgrastim, Lénograstim, Pegfilgrastim) sont indiqués en prophylaxie primaire de la neutropénie fébrile lorsque le risque de neutropénie est ≥20%, en prophylaxie secondaire après un épisode de neutropénie fébrile, et en traitement de la neutropénie fébrile. Les G-CSF longue action (Pegfilgrastim) sont préférés pour leur commodité d'administration (1 seule injection par cycle versus quotidien pour les G-CSF courts).",
+    "protocoles": [
+      "Filgrastim 5µg/kg/j SC à débuter 24-72h après la fin de la chimiothérapie jusqu'à RAN > 2000/mm³ post-nadir",
+      "Lénograstim 150µg/m²/j SC à débuter 24-72h après la fin de la chimiothérapie",
+      "Pegfilgrastim 6mg SC (1 injection par cycle) 24h après la fin de la chimiothérapie",
+      "Prophylaxie primaire recommandée si risque neutropénie fébrile ≥20% : Cisplatine, Docetaxel, FOLFIRI haute dose, AC dose-dense, FEC, schémas TCBH"
+    ],
+    "contexte_marocain": "Le Filgrastim et le Pegfilgrastim sont disponibles dans les centres d'oncologie marocains.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "G-CSF",
+      "Filgrastim",
+      "Pegfilgrastim",
+      "neutropénie",
+      "neutropénie fébrile",
+      "prophylaxie",
+      "chimiothérapie dose-dense"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "On peut injecter un facteur de croissance (G-CSF) après la chimiothérapie pour stimuler la production de globules blancs et éviter les infections graves. Une injection longue durée (Pegfilgrastim) suffit pour tout le cycle.",
+    "questions_possibles": [
+      "Pourquoi utilise-t-on des injections de G-CSF après une chimiothérapie ?",
+      "Qu'est-ce que le Pegfilgrastim et à quoi sert-il ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_030",
+    "categorie": "Soins de support",
+    "sous_categorie": "Thrombose et cancer",
+    "titre": "Prévention et traitement de la thrombose veineuse associée au cancer",
+    "contenu": "Le cancer est un facteur de risque majeur de thromboembolie veineuse (TEV). La prévention primaire est indiquée pour les patients hospitalisés et certains patients ambulatoires à haut risque (score de Khorana ≥2). Les héparines de bas poids moléculaire (HBPM) sont le traitement de référence de la TEV associée au cancer. Les anticoagulants oraux directs (Rivaroxaban, Apixaban) ont montré une efficacité au moins équivalente avec une voie d'administration orale plus pratique.",
+    "protocoles": [
+      "Prophylaxie chez patient hospitalisé : Enoxaparine 40mg/j SC ou Nadroparine 2850 UI/j SC",
+      "Prophylaxie ambulatoire (Khorana ≥2) : Rivaroxaban 10mg/j ou Apixaban 2.5mg x2/j",
+      "Traitement TEV : Enoxaparine 100 UI/kg x2/j SC (ou 150 UI/kg x1/j) - minimum 3-6 mois",
+      "Traitement TEV option orale : Rivaroxaban 15mg x2/j x 3 semaines puis 20mg/j ou Apixaban 10mg x2/j x 1 sem puis 5mg x2/j",
+      "TVP superficielle sur cathéter : Enoxaparine 100 UI/kg/j SC pendant 3 mois minimum"
+    ],
+    "contexte_marocain": "Les HBPM (Enoxaparine, Nadroparine) sont disponibles au Maroc. Les AOD (Rivaroxaban, Apixaban) sont également accessibles.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "thrombose",
+      "TEV",
+      "HBPM",
+      "Enoxaparine",
+      "Rivaroxaban",
+      "Apixaban",
+      "Khorana",
+      "anticoagulation",
+      "cancer",
+      "thromboembolie"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le cancer augmente le risque de caillot dans les jambes (phlébite) ou dans les poumons. On peut prévenir ou traiter ce risque avec des injections d'héparine ou des comprimés anticoagulants (Rivaroxaban, Apixaban).",
+    "questions_possibles": [
+      "Pourquoi les patients atteints de cancer ont-ils un risque plus élevé de thrombose ?",
+      "Comment prévient-on les caillots de sang chez un patient sous chimiothérapie ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_031",
+    "categorie": "Soins de support",
+    "sous_categorie": "Gestion de la douleur cancéreuse",
+    "titre": "Prise en charge de la douleur en oncologie",
+    "contenu": "La douleur est un symptôme majeur en oncologie. La prise en charge repose sur les recommandations de l'OMS (palier analgésique). Pour les douleurs légères à modérées (palier 1) : paracétamol, AINS. Pour les douleurs modérées à sévères (palier 2) : tramadol, codéine. Pour les douleurs sévères (palier 3) : morphine et opioïdes forts (oxycodone, fentanyl transdermique, hydromorphone). La rotation des opioïdes est une stratégie utile en cas d'effets secondaires ou de tolérance.",
+    "protocoles": [
+      "Palier 1 : Paracétamol 1g x3-4/j ± AINS (Ibuprofène 400-600mg x3/j, Diclofénac 50mg x3/j)",
+      "Palier 2 : Tramadol 50-100mg x4/j (max 400mg/j) ou Codéine 30-60mg x4/j",
+      "Palier 3 : Morphine orale libération immédiate 5-10mg q4h, titration progressive",
+      "Palier 3 : Morphine LP 30-60mg x2/j en relais de la LI",
+      "Palier 3 : Fentanyl transdermique (patch 25-100µg/h q72h) - rotation d'opioïde",
+      "Palier 3 : Oxycodone LP 10-80mg x2/j",
+      "Douleur neuropathique : Gabapentine 300mg x3/j (titration jusqu'à 3600mg/j) ou Prégabaline 75mg x2/j"
+    ],
+    "contexte_marocain": "La morphine et les opioïdes forts sont disponibles dans les centres d'oncologie marocains spécialisés. Le programme national de lutte contre la douleur cancéreuse est en développement au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "douleur",
+      "analgésie",
+      "morphine",
+      "opioïdes",
+      "OMS",
+      "palier analgésique",
+      "fentanyl",
+      "neuropathique",
+      "soins palliatifs"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour traiter la douleur du cancer, on utilise l'échelle de l'OMS : d'abord du paracétamol ou des anti-inflammatoires, puis du tramadol, puis la morphine. La morphine est un médicament efficace et sûr pour la douleur sévère.",
+    "questions_possibles": [
+      "Comment gère-t-on la douleur chez un patient atteint de cancer ?",
+      "La morphine est-elle dangereuse pour un patient cancer ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_032",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Maladie résistante à la castration (mCRPC)",
+    "titre": "Traitement du cancer de la prostate résistant à la castration métastatique",
+    "contenu": "Le cancer de la prostate résistant à la castration métastatique (mCRPC) est défini par la progression biologique ou radiologique malgré une castration efficace (testostérone < 50ng/dL). Les nouvelles hormonothérapies (Abiratérone + Prednisone, Enzalutamide, Darolutamide) et le Docetaxel sont les options de 1ère ligne. Le Cabazitaxel est une option de 2ème ligne après Docetaxel. Le Ra-223 (Xofigo) est indiqué en cas de métastases osseuses symptomatiques sans métastases viscérales.",
+    "protocoles": [
+      "Abiratérone 1000mg/j + Prednisone 5mg x2/j (maintien castration médicale/chirurgicale)",
+      "Enzalutamide 160mg/j per os (maintien castration)",
+      "Darolutamide 600mg x2/j per os (maintien castration)",
+      "Docetaxel 75mg/m² q3s + Prednisone 5mg x2/j (6-10 cycles)",
+      "Cabazitaxel 25mg/m² q3s + Prednisone 5mg x2/j + G-CSF (2ème ligne après Docetaxel)",
+      "Ra-223 (Radium-223) 55kBq/kg IV q4s x6 injections (métastases osseuses symptomatiques)"
+    ],
+    "contexte_marocain": "L'Abiratérone et le Docetaxel sont disponibles au Maroc. L'Enzalutamide a l'AMM au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer prostate",
+      "mCRPC",
+      "résistant castration",
+      "Abiratérone",
+      "Enzalutamide",
+      "Docetaxel",
+      "Cabazitaxel",
+      "Ra-223"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Si le cancer de la prostate ne répond plus à la simple castration, on donne comprimés (Abiratérone, Enzalutamide) ou de la chimiothérapie (Docetaxel).",
+    "questions_possibles": [
+      "Quels sont les traitements pour un cancer de la prostate résistant à la castration ?",
+      "Quelle est la différence entre Abiratérone et Enzalutamide ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_033",
+    "categorie": "Cancer de la vessie",
+    "sous_categorie": "Maladie métastatique",
+    "titre": "Traitement du cancer de la vessie métastatique",
+    "contenu": "Le carcinome urothélial métastatique est traité en 1ère ligne par une chimiothérapie à base de platine (MVAC ou GemCis). Pour les patients inéligibles au cisplatine, la gemcitabine + carboplatine ou l'atézolizumab (si PD-L1+) sont des options. Le Pembrolizumab a démontré sa supériorité sur la chimiothérapie en 2ème ligne (étude Keynote-045). En cas de réponse complète/partielle après GemCis, l'Avélumab en maintenance améliore la SSP et la SG (étude Javelin Bladder 100).",
+    "protocoles": [
+      "GemCis : Gemcitabine 1000mg/m² J1, J8 + Cisplatine 70mg/m² J1 q21j (4-6 cycles) - 1ère ligne éligibles cisplatine",
+      "mVAC dose-dense : Methotrexate 30mg/m² J1 + Vinblastine 3mg/m² J2 + Doxorubicine 30mg/m² J2 + Cisplatine 70mg/m² J2 + G-CSF q14j",
+      "GemCarbo : Gemcitabine 1000mg/m² J1, J8 + Carboplatine AUC4.5 J1 q21j - inéligibles cisplatine",
+      "Avélumab 800mg q2s - maintenance après GemCis (réponse complète/partielle/stabilisation)",
+      "Pembrolizumab 200mg q3s - 2ème ligne post-platine"
+    ],
+    "contexte_marocain": "La GemCis est disponible au Maroc. L'Atézolizumab et le Pembrolizumab sont accessibles dans certains centres.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer vessie",
+      "urothélial",
+      "GemCis",
+      "MVAC",
+      "Pembrolizumab",
+      "Avélumab",
+      "immunothérapie",
+      "platine",
+      "métastatique"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le traitement du cancer de la vessie métastatique commence par une chimiothérapie (GemCis). Après la chimio, on peut faire un traitement d'entretien (Avélumab) pour prolonger la réponse.",
+    "questions_possibles": [
+      "Quel est le traitement de référence pour un cancer de la vessie métastatique ?",
+      "Qu'est-ce que le traitement de maintenance par Avélumab ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_034",
+    "categorie": "Carcinome hépatocellulaire",
+    "sous_categorie": "Stade avancé - 1ère ligne",
+    "titre": "Traitement du carcinome hépatocellulaire (CHC) avancé - 1ère ligne",
+    "contenu": "Le carcinome hépatocellulaire est chimiorésistant : aucune chimiothérapie conventionnelle n'a démontré un bénéfice en survie dans les CHC avancés. L'association Atézolizumab + Bevacizumab est devenue le nouveau standard de 1ère ligne (étude IMbrave 150), montrant un bénéfice significatif en SG (19.2 vs 13.4 mois) et en SSP par rapport au Sorafénib. Le Sorafénib et le Lenvatinib restent des options valides. Un bilan endoscopique avec traitement préventif des varices est obligatoire avant le Bevacizumab.",
+    "protocoles": [
+      "Atézolizumab 1200mg q3s + Bevacizumab 15mg/kg q3s - standard 1ère ligne (Child-Pugh A, PS 0-1)",
+      "Sorafénib 400mg x2/j per os - option 1ère ligne (Child-Pugh A ou B, PS 0-2)",
+      "Lenvatinib 12mg/j (si poids ≥60kg) ou 8mg/j (si poids < 60kg) per os - alternative au Sorafénib",
+      "Tremelimumab + Durvalumab - option si non éligible à Atézolizumab+Bevacizumab (non disponible au Maroc)"
+    ],
+    "contexte_marocain": "Le Sorafénib a l'AMM au Maroc pour le CHC. L'association Atézolizumab + Bevacizumab a l'AMM marocaine. Le CHC est la première cause de cancer primitif du foie au Maroc, souvent lié à l'hépatite B et C.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "carcinome hépatocellulaire",
+      "CHC",
+      "Sorafénib",
+      "Atézolizumab",
+      "Bevacizumab",
+      "IMbrave 150",
+      "Child-Pugh",
+      "hépatite",
+      "immunothérapie"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour le cancer du foie avancé non opérable, on n'utilise pas la chimiothérapie classique. Le nouveau standard est l'association d'immunothérapie (Atézolizumab) et d'un anti-angiogénique (Bevacizumab).",
+    "questions_possibles": [
+      "Quel traitement pour un cancer du foie avancé (non opérable) ?",
+      "Qu'est-ce que l'association Atézolizumab + Bevacizumab ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_035",
+    "categorie": "Généralités",
+    "sous_categorie": "Contexte oncologique marocain",
+    "titre": "Contexte oncologique marocain - Guide des Protocoles 2024",
+    "contenu": "Le Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition (Avril 2024), est édité par l'Association Marocaine de Formation et de Recherche en Oncologie Médicale (AMFROM) sous la direction du Pr Errihani Hassan, Chef de service à l'Institut National d'Oncologie (INO) de Rabat. Ce guide couvre les cancers du sein, gynécologiques, digestifs, pulmonaires, ORL, sarcomes, urologiques, cutanés et cérébraux, ainsi que les soins de support. Il adapte les recommandations internationales au contexte marocain, notamment en indiquant la disponibilité des molécules et leurs AMM (Autorisations de Mise sur le Marché) au Maroc. Les centres de référence incluent l'INO de Rabat, les CHU de Fès, Casablanca, Marrakech, Oujda, et les centres régionaux d'oncologie.",
+    "protocoles": [],
+    "contexte_marocain": "Les centres d'oncologie marocains incluent l'INO (Rabat), CHU Ibn Sina (Rabat), CHU Hassan II (Fès), CHU Ibn Rochd (Casablanca), CHU Mohammed VI (Marrakech), CHU Mohammed I (Oujda), Hôpital Cheikh Khalifa (Casablanca), et plusieurs centres régionaux d'oncologie.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "Maroc",
+      "oncologie",
+      "AMFROM",
+      "INO",
+      "AMM",
+      "CHU",
+      "protocoles",
+      "guide 2024",
+      "Errihani",
+      "centres oncologie"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Le Maroc dispose d'un guide officiel pour traiter les cancers, édité par l'association AMFROM. Ce guide liste les meilleurs traitements disponibles au Maroc et adapte les recommandations mondiales au contexte local.",
+    "questions_possibles": [
+      "Quels sont les principaux centres d'oncologie au Maroc ?",
+      "Existe-t-il un guide officiel pour le traitement du cancer au Maroc ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_036",
+    "categorie": "Cancer de l'œsophage",
+    "sous_categorie": "Stade localisé",
+    "titre": "Traitement du cancer de l'œsophage localement avancé",
+    "contenu": "Pour les carcinomes épidermoïdes de l'œsophage, la radiochimiothérapie concomitante (protocole CROSS ou PRODIGE5-ACCORD17) est le standard néo-adjuvant avant chirurgie pour les tumeurs résécables. La chirurgie seule (œsophagectomie) est une option pour les stades précoces. Pour les adénocarcinomes de la jonction œso-gastrique, le FLOT péri-opératoire ou la radiochimiothérapie néo-adjuvante sont des options.",
+    "protocoles": [
+      "CROSS : Carboplatine AUC2 + Paclitaxel 50mg/m² hebdomadaire x5 + RT 41.4 Gy (28 fractions) - néo-adjuvant épidermoïde et adénocarcinome",
+      "PRODIGE5 : Oxaliplatine 85mg/m² J1 + Leucovorin 200mg/m² J1 + 5FU 1000mg/m²/j J1-J4 q14j x3 + RT 50 Gy - néo-adjuvant épidermoïde",
+      "Métastatique épidermoïde : Cisplatine 80mg/m² + 5FU 1000mg/m²/j J1-J4 q21j + Nivolumab ou Pembrolizumab si PD-L1+"
+    ],
+    "contexte_marocain": "Le cancer de l'œsophage est souvent diagnostiqué à des stades avancés au Maroc. La chirurgie est disponible dans les CHU.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "cancer œsophage",
+      "CROSS",
+      "FLOT",
+      "radiochimiothérapie",
+      "Paclitaxel",
+      "Carboplatine",
+      "Oxaliplatine",
+      "néo-adjuvant",
+      "épidermoïde"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer de l'œsophage, on fait souvent de la radiothérapie associée à une petite dose de chimiothérapie (Carboplatine + Paclitaxel) avant l'opération (protocole CROSS).",
+    "questions_possibles": [
+      "Quel traitement avant l'opération pour un cancer de l'œsophage ?",
+      "Qu'est-ce que le protocole CROSS ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_037",
+    "categorie": "Soins de support",
+    "sous_categorie": "Mucite et toxicité cutanée",
+    "titre": "Prise en charge de la mucite et de la toxicité cutanée chimio-induite",
+    "contenu": "La mucite est une complication fréquente des chimiothérapies à base de 5FU, de Méthotrexate et des anthracyclines. Sa prévention repose sur une bonne hygiène buccale. Le traitement est symptomatique : bains de bouche antiseptiques, analgésiques topiques. La cryothérapie buccale (glace dans la bouche pendant la perfusion de 5FU) réduit l'incidence et la sévérité de la mucite. La toxicité cutanée (syndrome main-pied) est fréquente avec la Capécitabine et le Sorafénib. Elle nécessite une réduction de dose et des soins locaux.",
+    "protocoles": [
+      "Mucite prévention : bains de bouche chlorhexidine 0.12% x4/j + brossage dents douce x2/j",
+      "Mucite traitement grade 1-2 : bains de bouche bicarbonate 14/1000 + analgésiques topiques (Xylocaïne visqueuse)",
+      "Mucite grade 3-4 : hydratation IV + morphine IV + consultation urgente + arrêt/report chimiothérapie",
+      "Cryothérapie buccale : glace dans la bouche 5 min avant + pendant 30 min de perfusion 5FU",
+      "Syndrome main-pied grade 1 : crème émolliente (urée 10-20%), protections mécaniques",
+      "Syndrome main-pied grade 2-3 : réduction dose Capécitabine de 25-50%, soins locaux intensifs"
+    ],
+    "contexte_marocain": "Les soins de support pour la mucite sont disponibles dans tous les centres d'oncologie marocains.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "mucite",
+      "toxicité cutanée",
+      "syndrome main-pied",
+      "Capécitabine",
+      "5FU",
+      "cryothérapie",
+      "soins de support",
+      "bains de bouche"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "La chimiothérapie peut causer des aphtes dans la bouche (mucite) et une desquamation des mains et pieds (syndrome main-pied). Des bains de bouche, la glace (cryothérapie) et des crèmes peuvent aider.",
+    "questions_possibles": [
+      "Comment soulager les aphtes causés par la chimiothérapie ?",
+      "Que faire en cas de syndrome main-pied sous Capécitabine ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_038",
+    "categorie": "Soins de support",
+    "sous_categorie": "Neuropathie périphérique induite par la chimiothérapie",
+    "titre": "Prise en charge de la neuropathie périphérique chimio-induite",
+    "contenu": "La neuropathie périphérique chimio-induite (NPCI) est une complication fréquente des sels de platine (Oxaliplatine, Cisplatine), des taxanes (Paclitaxel, Docetaxel) et des alcaloïdes de la pervenche (Vincristine). Pour l'Oxaliplatine, la neuropathie aiguë est réversible mais la chronique peut être persistante. Il n'existe pas de traitement préventif validé. La Duloxétine est le seul traitement ayant montré une efficacité modérée dans la NPCI douloureuse. La réduction de dose ou l'arrêt du médicament causal est parfois nécessaire.",
+    "protocoles": [
+      "NPCI douloureuse : Duloxétine 30mg/j x1 semaine puis 60mg/j (traitement de 5 semaines)",
+      "NPCI : Gabapentine 300mg x3/j (titration jusqu'à 3600mg/j maximum)",
+      "NPCI : Prégabaline 75mg x2/j (titration jusqu'à 600mg/j)",
+      "NPCI (neuropathie aiguë à l'Oxaliplatine) : perfusion de Calcium-gluconate 1g + Magnésium sulfate 1g avant/après Oxaliplatine (résultats contradictoires)",
+      "Réduction de dose Oxaliplatine si grade 2 persistant : -25% ; arrêt si grade 3-4"
+    ],
+    "contexte_marocain": "La Duloxétine et la Gabapentine sont disponibles au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "neuropathie",
+      "NPCI",
+      "Oxaliplatine",
+      "Paclitaxel",
+      "Duloxétine",
+      "Gabapentine",
+      "Prégabaline",
+      "Vincristine",
+      "toxicité neurologique"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "La chimiothérapie peut endommager les nerfs (fourmillements, engourdissements, douleurs). On peut utiliser des médicaments comme la Duloxétine ou la Gabapentine pour atténuer ces symptômes.",
+    "questions_possibles": [
+      "Comment traiter les fourmillements et douleurs nerveuses après une chimio ?",
+      "Quels médicaments peut-on prendre contre la neuropathie chimio-induite ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_039",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "HER2 positif - Maladie métastatique",
+    "titre": "Traitement du cancer du sein HER2+ métastatique",
+    "contenu": "La 1ère ligne métastatique HER2+ repose sur le Trastuzumab + Pertuzumab + chimiothérapie (Docetaxel ou Paclitaxel) selon les résultats de l'étude CLEOPATRA. En 2ème ligne, le TDM-1 (Trastuzumab emtansine) a montré sa supériorité (étude EMILIA). Le Trastuzumab-déruxtécan (T-DXd) a montré des résultats remarquables (taux de réponse > 60%) en 3ème ligne et au-delà (étude DESTINY-Breast03), devenant un standard de 2ème ligne après progression sous TDM-1 ou en l'absence d'accès au TDM-1.",
+    "protocoles": [
+      "1ère ligne : Trastuzumab 8mg/kg puis 6mg/kg q3s + Pertuzumab 840mg puis 420mg q3s + Docetaxel 75mg/m² q3s (jusqu'à progression ou toxicité)",
+      "1ère ligne si Docetaxel CI : Trastuzumab + Pertuzumab + Paclitaxel 80mg/m² hebdomadaire",
+      "2ème ligne : TDM-1 (Trastuzumab emtansine) 3.6mg/kg q3s",
+      "3ème ligne : Trastuzumab-déruxtécan (T-DXd) 5.4mg/kg q3s (DESTINY-Breast03)",
+      "Lapatinib 1250mg/j + Capécitabine 2000mg/m² J1-J14 q21j - option si CI autres"
+    ],
+    "contexte_marocain": "Le Trastuzumab et le Pertuzumab ont l'AMM au Maroc. Le TDM-1 est accessible. Le T-DXd (Trastuzumab-déruxtécan) est en cours d'accessibilité au Maroc.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "HER2+",
+      "cancer sein métastatique",
+      "Trastuzumab",
+      "Pertuzumab",
+      "TDM-1",
+      "T-DXd",
+      "CLEOPATRA",
+      "EMILIA",
+      "DESTINY-Breast03",
+      "Lapatinib"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer du sein HER2+ métastatique, on commence par un double blocage (Trastuzumab + Pertuzumab) avec chimiothérapie. Si progression, on passe au TDM1. De nouveaux médicaments encore plus puissants (Enhertu) arrivent.",
+    "questions_possibles": [
+      "Quel est le traitement de première ligne pour un cancer du sein métastatique HER2+ ?",
+      "Qu'est-ce que le TDM1 et comment fonctionne-t-il ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_040",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Triple négatif - Stade métastatique",
+    "titre": "Traitement du cancer du sein triple négatif métastatique",
+    "contenu": "Le cancer du sein triple négatif métastatique est de pronostic sévère. Le statut PD-L1 (CPS), le statut BRCA germinal et l'expression de TROP-2 orientent les choix thérapeutiques. Le Pembrolizumab + chimiothérapie est le standard de 1ère ligne si PD-L1 CPS ≥10 (étude Keynote-355). L'Olaparib ou le Talazoparib sont indiqués si mutation BRCA germinale (étude OlympiAD). Le Sacituzumab govitécan (anticorps anti-TROP2) montre une activité significative en 2ème ligne.",
+    "protocoles": [
+      "1ère ligne : Pembrolizumab 200mg q3s + Nab-paclitaxel 100mg/m² J1,J8,J15 q28j (si CPS ≥10)",
+      "1ère ligne : Pembrolizumab 200mg q3s + Gemcitabine 1000mg/m² J1,J8 + Carboplatine AUC2 J1,J8 q21j (si CPS ≥10)",
+      "1ère ligne si BRCA muté : Olaparib 300mg x2/j ou Talazoparib 1mg/j",
+      "1ère ligne si PD-L1 négatif : Nab-paclitaxel, Carboplatine, Gemcitabine, Capécitabine",
+      "2ème ligne : Sacituzumab govitécan 10mg/kg J1,J8 q21j (TROP-2)",
+      "Eribuline 1.4mg/m² J1,J8 q21j - option 2ème ligne"
+    ],
+    "contexte_marocain": "Le Pembrolizumab a l'AMM au Maroc. L'Olaparib est disponible. Le Sacituzumab govitécan est en cours d'accessibilité.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024",
+    "mots_cles": [
+      "TNBC",
+      "triple négatif",
+      "métastatique",
+      "Pembrolizumab",
+      "PD-L1",
+      "Olaparib",
+      "BRCA",
+      "Sacituzumab",
+      "TROP-2",
+      "Keynote-355"
+    ],
+    "type": "protocole_technique",
+    "contenu_simplifie": "Pour un cancer du sein triple négatif métastatique, on utilise l'immunothérapie (Pembrolizumab) si la tumeur a un fort marqueur PD-L1. Si la patiente a une mutation BRCA, on utilise l'Olaparib.",
+    "questions_possibles": [
+      "Comment traite-t-on un cancer du sein triple négatif métastatique ?",
+      "Quand utilise-t-on l'immunothérapie dans le cancer triple négatif ?"
+    ],
+    "niveau": "expert"
+  },
+  {
+    "id": "doc_n001",
+    "type": "definition",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du sein ?",
+    "contenu": "Le cancer du sein est une maladie dans laquelle des cellules du tissu mammaire se multiplient de manière incontrôlée et forment une tumeur. Il peut toucher les femmes et, plus rarement, les hommes. Il existe plusieurs types de cancer du sein selon les cellules atteintes (canaux galactophores, lobules) et selon la présence ou l'absence de certaines protéines (récepteurs hormonaux, HER2).",
+    "contenu_simplifie": "Le cancer du sein se forme quand des cellules du sein se multiplient anormalement et créent une boule. C'est le cancer le plus fréquent chez la femme au Maroc. Il existe plusieurs types, et le traitement dépend du type précis.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce que le cancer du sein exactement ?",
+      "Le cancer du sein touche-t-il uniquement les femmes ?",
+      "Pourquoi le cancer du sein est-il si fréquent au Maroc ?"
+    ],
+    "mots_cles": [
+      "cancer du sein",
+      "définition",
+      "tumeur",
+      "cellules",
+      "femme",
+      "Maroc"
+    ],
+    "contexte_marocain": "Le cancer du sein est le cancer le plus fréquent au Maroc chez la femme. L'âge moyen au diagnostic est plus jeune qu'en Europe (autour de 48 ans).",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n002",
+    "type": "symptomes",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer du sein ?",
+    "contenu": "Les symptômes du cancer du sein peuvent inclure : une boule ou masse dure dans le sein ou l'aisselle, une modification de la forme ou du volume du sein, un changement de la peau (rougeur, peau d'orange, rétraction), un écoulement du mamelon (surtout sanglant), un mamelon rétracté ou qui change d'aspect, une douleur persistante dans le sein (moins fréquent). Ces signes ne sont pas toujours synonymes de cancer, mais toute anomalie doit être signalée à un médecin.",
+    "contenu_simplifie": "Consultez un médecin si vous remarquez : une boule dans votre sein ou sous l'aisselle, un changement de taille ou de forme du sein, une peau qui ressemble à une orange, un écoulement du mamelon, ou une douleur persistante.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les signes qui doivent m'alerter pour un cancer du sein ?",
+      "Comment savoir si j'ai un cancer du sein ?",
+      "La douleur dans le sein est-elle un signe de cancer ?"
+    ],
+    "mots_cles": [
+      "symptômes",
+      "cancer du sein",
+      "boule",
+      "sein",
+      "mamelon",
+      "peau d'orange",
+      "signes"
+    ],
+    "contexte_marocain": "Au Maroc, beaucoup de patientes consultent tardivement. Il est conseillé de faire un auto-examen du sein chaque mois après les règles.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n003",
+    "type": "diagnostic",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Comment diagnostique-t-on un cancer du sein ?",
+    "contenu": "Le diagnostic repose sur plusieurs examens : la mammographie (radio du sein), l'échographie mammaire, et la biopsie (prélèvement d'un morceau de tissu). La biopsie est l'examen qui confirme le diagnostic et permet de connaître le type de cancer.",
+    "contenu_simplifie": "Pour savoir si c'est un cancer, le médecin fait : une mammographie, une échographie, et surtout une biopsie. C'est cette dernière qui permet de confirmer le diagnostic.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels examens faut-il faire pour détecter un cancer du sein au Maroc ?",
+      "À quoi sert une biopsie du sein ?",
+      "La mammographie est-elle douloureuse ?"
+    ],
+    "mots_cles": [
+      "diagnostic",
+      "mammographie",
+      "échographie",
+      "biopsie",
+      "dépistage"
+    ],
+    "contexte_marocain": "La mammographie est disponible dans les CHU et les centres d'oncologie. Le dépistage gratuit n'est pas encore généralisé, mais des campagnes de sensibilisation existent.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n004",
+    "type": "traitement_simple",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du sein au Maroc ?",
+    "contenu": "Le traitement dépend du type et du stade du cancer. Il peut combiner : l'opération (ablation de la tumeur ou du sein), la radiothérapie (rayons), la chimiothérapie (médicaments puissants), l'hormonothérapie (comprimés) ou des thérapies ciblées.",
+    "contenu_simplifie": "Les médecins peuvent utiliser l'opération, la chimiothérapie, la radiothérapie, des médicaments hormonaux (comprimés) ou des immunothérapies. Le plan de traitement est personnalisé.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelles sont les différentes options pour traiter un cancer du sein au Maroc ?",
+      "Doit-on obligatoirement enlever le sein en cas de cancer ?"
+    ],
+    "mots_cles": [
+      "traitement",
+      "chirurgie",
+      "chimiothérapie",
+      "radiothérapie",
+      "hormonothérapie"
+    ],
+    "contexte_marocain": "Tous ces traitements sont disponibles au Maroc. La prise en charge peut être financée par le RAMED, la CNSS ou la CNOPS.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n005",
+    "type": "prevention",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Comment prévenir le cancer du sein ?",
+    "contenu": "Bien qu'on ne puisse pas totalement l'éviter, on peut réduire les risques : allaiter ses enfants, pratiquer une activité physique régulière, maintenir un poids sain, limiter l'alcool, et faire des mammographies de dépistage régulières après 50 ans.",
+    "contenu_simplifie": "Pour réduire les risques : faites du sport, mangez équilibré, limitez l'alcool, et faites des mammographies régulières après 50 ans.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Que faire pour diminuer son risque de cancer du sein ?",
+      "À partir de quel âge faut-il faire une mammographie ?"
+    ],
+    "mots_cles": [
+      "prévention",
+      "dépistage",
+      "allaitement",
+      "activité physique",
+      "poids"
+    ],
+    "contexte_marocain": "Le ministère de la Santé encourage le dépistage précoce. Des campagnes sont menées dans les centres de santé.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n006",
+    "type": "definition",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer colorectal ?",
+    "contenu": "Le cancer colorectal est un cancer du côlon ou du rectum. Il se développe souvent à partir de polypes bénins. Détecté tôt, il se guérit très bien.",
+    "contenu_simplifie": "C'est un cancer du gros intestin. Il commence souvent par une petite excroissance bénigne (polype) qui, avec le temps, peut devenir cancéreuse.",
+    "protocoles": [],
+    "questions_possibles": [
+      "C'est quoi un cancer du côlon ?",
+      "Le cancer colorectal est-il fréquent au Maroc ?"
+    ],
+    "mots_cles": [
+      "côlon",
+      "rectum",
+      "polype",
+      "intestin"
+    ],
+    "contexte_marocain": "Son incidence augmente au Maroc, probablement à cause des changements alimentaires.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n007",
+    "type": "symptomes",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer colorectal ?",
+    "contenu": "Les symptômes incluent : du sang dans les selles, un changement du transit (diarrhée ou constipation), des douleurs abdominales, une perte de poids inexpliquée ou une fatigue extrême.",
+    "contenu_simplifie": "Consultez un médecin si vous avez du sang dans les selles, des troubles du transit qui durent, ou une fatigue inhabituelle.",
+    "protocoles": [],
+    "questions_possibles": [
+      "À quoi reconnaît-on un cancer du côlon ?",
+      "Le sang dans les selles est-il toujours un signe de cancer ?"
+    ],
+    "mots_cles": [
+      "sang selles",
+      "diarrhée",
+      "constipation",
+      "douleur"
+    ],
+    "contexte_marocain": "La coloscopie est l'examen de référence pour l'exploration du côlon et est disponible dans les CHU.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n008",
+    "type": "diagnostic",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "Comment diagnostique-t-on un cancer colorectal ?",
+    "contenu": "Le diagnostic repose sur la coloscopie, un examen qui permet de voir l'intérieur du côlon et de faire des biopsies.",
+    "contenu_simplifie": "Le médecin utilise une caméra souple (coloscopie) pour regarder l'intérieur du côlon et prélever un morceau en cas de doute.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quel examen permet de voir le côlon ?",
+      "La coloscopie est-elle douloureuse ?"
+    ],
+    "mots_cles": [
+      "coloscopie",
+      "biopsie",
+      "diagnostic"
+    ],
+    "contexte_marocain": "La coloscopie est réalisable dans les CHU et les grandes cliniques privées.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n009",
+    "type": "traitement_simple",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer colorectal localisé ?",
+    "contenu": "Le traitement principal est l'opération. Une chimiothérapie est souvent nécessaire après l'opération si le cancer a touché les ganglions.",
+    "contenu_simplifie": "On enlève la partie du côlon malade (opération). Une chimiothérapie après l'opération peut être nécessaire.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle est l'opération pour un cancer du côlon ?",
+      "Faut-il toujours une chimiothérapie après l'opération ?"
+    ],
+    "mots_cles": [
+      "chirurgie",
+      "colectomie",
+      "traitement",
+      "adjuvant"
+    ],
+    "contexte_marocain": "Les chirurgies du côlon sont réalisées dans les CHU. Une stomie (poche) n'est pas toujours nécessaire.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n010",
+    "type": "definition",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du poumon ?",
+    "contenu": "C'est un cancer qui prend naissance dans les poumons. La cigarette est la principale cause. Il existe deux grands types : le cancer non à petites cellules (le plus fréquent) et le cancer à petites cellules.",
+    "contenu_simplifie": "Le cancer du poumon est une tumeur maligne dans les poumons. Le tabac est la cause numéro 1.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelles sont les causes du cancer du poumon ?",
+      "Tous les fumeurs auront-ils un cancer du poumon ?"
+    ],
+    "mots_cles": [
+      "poumon",
+      "tabac",
+      "CPNPC",
+      "CPC"
+    ],
+    "contexte_marocain": "Le tabagisme est encore très répandu au Maroc, touchant principalement les hommes.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n011",
+    "type": "symptomes",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer du poumon ?",
+    "contenu": "Les symptômes sont : une toux persistante, des crachats de sang, un essoufflement, des douleurs thoraciques, une fatigue inexpliquée.",
+    "contenu_simplifie": "Attention à une toux qui dure depuis plus de 3 semaines, surtout si vous êtes fumeur, ou si vous crachez du sang.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quand faut-il s'inquiéter d'une toux ?",
+      "Le cancer du poumon fait-il mal ?"
+    ],
+    "mots_kes": [
+      "toux",
+      "hémoptysie",
+      "douleur thoracique"
+    ],
+    "contexte_marocain": "Beaucoup de cancers du poumon sont diagnostiqués tardivement au Maroc faute de dépistage.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n012",
+    "type": "diagnostic",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Généralités",
+    "titre": "Comment diagnostique-t-on un cancer du poumon ?",
+    "contenu": "Le diagnostic repose sur un scanner du thorax et une biopsie pour confirmer le cancer.",
+    "contenu_simplifie": "On fait un scanner des poumons. Si on voit une tumeur, on fait une biopsie (prélèvement).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quel scanner permet de voir un cancer du poumon ?",
+      "Comment fait-on une biopsie du poumon ?"
+    ],
+    "mots_cles": [
+      "scanner",
+      "biopsie",
+      "bronchoscopie"
+    ],
+    "contexte_marocain": "Les scanners sont disponibles dans la plupart des CHU et centres d'imagerie.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n013",
+    "type": "traitement_simple",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du poumon ?",
+    "contenu": "Le traitement dépend du stade. Il peut s'agir d'opération, de radiothérapie, de chimiothérapie ou de nouvelles thérapies ciblées.",
+    "contenu_simplifie": "Si le cancer est localisé, on opère. S'il est trop gros ou métastatique, on utilise la radiothérapie et surtout des médicaments (chimiothérapie, immunothérapie).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Peut-on guérir d'un cancer du poumon ?",
+      "Qu'est-ce que l'immunothérapie pour le poumon ?"
+    ],
+    "mots_cles": [
+      "chirurgie",
+      "radiothérapie",
+      "immunothérapie"
+    ],
+    "contexte_marocain": "Les thérapies ciblées et l'immunothérapie sont disponibles dans les grands centres.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n014",
+    "type": "definition",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer de la prostate ?",
+    "contenu": "C'est le cancer le plus fréquent chez l'homme de plus de 50 ans. Il se développe dans la prostate, une glande située sous la vessie.",
+    "contenu_simplifie": "C'est le cancer masculin le plus fréquent après 50 ans. Il évolue souvent très lentement.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce que la prostate ?",
+      "À quel âge risque-t-on un cancer de la prostate ?"
+    ],
+    "mots_cles": [
+      "prostate",
+      "homme",
+      "PSA"
+    ],
+    "contexte_marocain": "Le cancer de la prostate est le deuxième cancer le plus fréquent chez l'homme au Maroc.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n015",
+    "type": "symptomes",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer de la prostate ?",
+    "contenu": "Aux premiers stades, il n'y a souvent aucun symptôme. Quand la tumeur est plus grosse, elle peut causer des difficultés à uriner.",
+    "contenu_simplifie": "Il n'y a pas de symptômes au début. Plus tard, on peut avoir des problèmes pour uriner.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Comment savoir si j'ai un cancer de la prostate ?",
+      "Les problèmes urinaires sont-ils toujours un cancer ?"
+    ],
+    "mots_cles": [
+      "uriner",
+      "symptômes précoces",
+      "dépistage"
+    ],
+    "contexte_marocain": "Le dosage sanguin du PSA est le principal moyen de dépistage précoce au Maroc.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n016",
+    "type": "traitement_simple",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer de la prostate localisé ?",
+    "contenu": "Si le cancer est localisé et non agressif, on peut faire de la radiothérapie ou opérer (ablation de la prostate).",
+    "contenu_simplifie": "Si la tumeur est petite, on peut l'enlever (chirurgie) ou la traiter par radiothérapie.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle opération pour un cancer de la prostate ?",
+      "Quels sont les effets secondaires de la radiothérapie ?"
+    ],
+    "mots_cles": [
+      "prostatectomie",
+      "radiothérapie",
+      "traitement local"
+    ],
+    "contexte_marocain": "La chirurgie et la radiothérapie sont disponibles dans les CHU.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n017",
+    "type": "definition",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du col de l'utérus ?",
+    "contenu": "Il est causé par un virus (HPV) transmis sexuellement et peut être évité par la vaccination.",
+    "contenu_simplifie": "C'est un cancer dû à un virus (HPV). On peut le prévenir par un vaccin.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quel virus provoque le cancer du col de l'utérus ?",
+      "Le vaccin contre le cancer du col est-il efficace ?"
+    ],
+    "mots_cles": [
+      "HPV",
+      "vaccination",
+      "frottis"
+    ],
+    "contexte_marocain": "La vaccination contre le HPV est désormais intégrée au programme national pour les jeunes filles.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n018",
+    "type": "symptomes",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer du col de l'utérus ?",
+    "contenu": "Les premiers symptômes peuvent être des saignements après les rapports sexuels ou entre les règles.",
+    "contenu_simplifie": "Attention aux saignements en dehors des règles ou après un rapport.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les signes d'un cancer du col ?",
+      "Les pertes de sang sont-elles normales à la ménopause ?"
+    ],
+    "mots_cles": [
+      "saignements",
+      "métrorragies",
+      "HPV"
+    ],
+    "contexte_marocain": "Le frottis de dépistage est disponible dans les centres de santé.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n019",
+    "type": "traitement_simple",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du col de l'utérus localisé ?",
+    "contenu": "On utilise souvent de la radiothérapie ou une opération.",
+    "contenu_simplifie": "Le traitement local (radiothérapie ou chirurgie) permet de guérir la majorité des cas diagnostiqués tôt.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce qu'une hystérectomie ?",
+      "La radiothérapie pour le col est-elle douloureuse ?"
+    ],
+    "mots_cles": [
+      "radiothérapie",
+      "hystérectomie",
+      "curiethérapie"
+    ],
+    "contexte_marocain": "La radiothérapie est disponible à l'INO de Rabat et dans les CHU.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n020",
+    "type": "prevention",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Généralités",
+    "titre": "Comment prévenir le cancer du col de l'utérus ?",
+    "contenu": "Par la vaccination des jeunes filles contre le HPV et par le dépistage régulier par frottis.",
+    "contenu_simplifie": "Faites-vous vacciner (pour les jeunes filles) et faites régulièrement un frottis.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Le vaccin contre le cancer du col est-il remboursé au Maroc ?",
+      "À partir de quel âge faire un frottis ?"
+    ],
+    "mots_cles": [
+      "vaccin HPV",
+      "frottis",
+      "dépistage"
+    ],
+    "contexte_marocain": "Le vaccin est disponible dans les centres de vaccination.",
+    "niveau": "simple",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_n021",
+    "type": "definition",
+    "categorie": "Cancer de l'ovaire",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer de l'ovaire ?",
+    "contenu": "Le cancer de l'ovaire est une tumeur maligne qui se développe dans les ovaires, les organes qui produisent les ovules chez la femme. Il est souvent découvert tardivement car il ne provoque pas de symptômes spécifiques au début. Le type le plus fréquent est le carcinome épithélial. Les mutations génétiques BRCA augmentent le risque.",
+    "contenu_simplifie": "C'est un cancer des ovaires, souvent détecté tard. Il n'y a pas de symptôme au début. Certaines femmes ont un risque plus élevé à cause d'une anomalie génétique (BRCA).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce qu'un cancer de l'ovaire ?",
+      "Quel est le lien entre la mutation BRCA et le cancer de l'ovaire ?"
+    ],
+    "mots_cles": ["cancer ovaire", "BRCA", "carcinome épithélial", "définition"],
+    "contexte_marocain": "Le diagnostic est souvent tardif au Maroc. Le test BRCA est possible dans certains centres.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n022",
+    "type": "symptomes",
+    "categorie": "Cancer de l'ovaire",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer de l'ovaire ?",
+    "contenu": "Les symptômes sont souvent vagues : ballonnements, douleurs pelviennes ou abdominales, difficultés à manger, envie fréquente d'uriner. Ces symptômes sont fréquents mais s'ils persistent, une consultation est nécessaire.",
+    "contenu_simplifie": "Attention aux ballonnements persistants, aux douleurs dans le bas du ventre ou à une sensation de satiété rapide.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les premiers signes d'un cancer de l'ovaire ?",
+      "Les ballonnements peuvent-ils être un signe de cancer ?"
+    ],
+    "mots_cles": ["ballonnements", "douleur pelvienne", "symptômes", "ovaire"],
+    "contexte_marocain": "Ces symptômes étant peu spécifiques, le diagnostic est souvent posé à un stade avancé.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n023",
+    "type": "diagnostic",
+    "categorie": "Cancer de l'ovaire",
+    "sous_categorie": "Généralités",
+    "titre": "Comment diagnostique-t-on un cancer de l'ovaire ?",
+    "contenu": "Le diagnostic repose sur une échographie pelvienne et un dosage sanguin du marqueur CA-125. Le diagnostic de certitude est fait après une biopsie ou une chirurgie.",
+    "contenu_simplifie": "On fait une échographie du ventre et une prise de sang. Pour être sûr, il faut parfois opérer.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quel examen pour détecter un cancer de l'ovaire ?",
+      "Que signifie le taux de CA-125 ?"
+    ],
+    "mots_cles": ["échographie", "CA-125", "diagnostic", "ovaire"],
+    "contexte_marocain": "L'échographie pelvienne est largement disponible au Maroc.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n024",
+    "type": "definition",
+    "categorie": "Carcinome hépatocellulaire",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du foie (carcinome hépatocellulaire) ?",
+    "contenu": "C'est le cancer primitif du foie le plus fréquent. Il survient presque toujours sur un foie malade (cirrhose), souvent causée par l'hépatite B ou C chronique.",
+    "contenu_simplifie": "C'est un cancer qui se développe dans un foie déjà malade (cirrhose), généralement à cause d'une hépatite.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce qui cause le cancer du foie ?",
+      "Quel est le lien entre l'hépatite B et le cancer du foie ?"
+    ],
+    "mots_cles": ["foie", "cirrhose", "hépatite B", "CHC"],
+    "contexte_marocain": "L'hépatite B est endémique au Maroc. La vaccination contre l'hépatite B aide à prévenir ce cancer.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n025",
+    "type": "traitement_simple",
+    "categorie": "Carcinome hépatocellulaire",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du foie non opérable ?",
+    "contenu": "Si la tumeur est trop grande ou que le foie est trop abîmé, on ne peut pas opérer. On utilise alors des médicaments (comme le Sorafénib) ou de l'immunothérapie.",
+    "contenu_simplifie": "On ne peut pas toujours enlever la tumeur. On utilise alors un traitement médicamenteux.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Que faire si le cancer du foie ne peut pas être opéré ?",
+      "Qu'est-ce que le Sorafénib ?"
+    ],
+    "mots_cles": ["Sorafenib", "traitement médical", "CHC avancé"],
+    "contexte_marocain": "Ces médicaments sont disponibles, mais nécessitent une prescription spécialisée.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n026",
+    "type": "definition",
+    "categorie": "Cancer de la vessie",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer de la vessie ?",
+    "contenu": "C'est un cancer qui se développe sur la paroi de la vessie. Le tabac est le principal facteur de risque. Le symptôme principal est la présence de sang dans les urines.",
+    "contenu_simplifie": "C'est une tumeur dans la vessie. Le tabac augmente beaucoup le risque. Le signe principal est du sang dans les urines.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les facteurs de risque du cancer de la vessie ?",
+      "Voir du sang dans ses urines, qu'est-ce que ça veut dire ?"
+    ],
+    "mots_cles": ["vessie", "hématurie", "tabac", "urothélium"],
+    "contexte_marocain": "Le diagnostic repose sur une échographie et une cystoscopie, disponibles dans les CHU.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n027",
+    "type": "traitement_simple",
+    "categorie": "Cancer de la vessie",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer de la vessie superficiel ?",
+    "contenu": "On enlève la tumeur par voie naturelle (résection) et on peut mettre un traitement (BCG) directement dans la vessie pour éviter qu'elle ne revienne.",
+    "contenu_simplifie": "On retire la tumeur sans ouvrir le ventre. On met ensuite un médicament dans la vessie.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce qu'une résection de tumeur de vessie ?",
+      "À quoi sert le BCG dans la vessie ?"
+    ],
+    "mots_cles": ["RTUV", "BCG", "traitement local", "vessie"],
+    "contexte_marocain": "Ce traitement est la norme et est bien maîtrisé dans les services d'urologie.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n028",
+    "type": "definition",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer de l'estomac ?",
+    "contenu": "C'est une tumeur qui se développe dans la paroi de l'estomac. Une bactérie appelée Helicobacter pylori est la principale cause.",
+    "contenu_simplifie": "C'est un cancer de l'estomac, souvent causé par une bactérie (H. pylori).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle bactérie peut causer un cancer de l'estomac ?",
+      "Peut-on guérir d'un cancer de l'estomac ?"
+    ],
+    "mots_cles": ["estomac", "H. pylori", "adénocarcinome", "gastrique"],
+    "contexte_marocain": "L'infection à H. pylori est très fréquente au Maroc. Traiter l'infection réduit le risque.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n029",
+    "type": "traitement_simple",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer de l'estomac localisé ?",
+    "contenu": "On commence souvent par une chimiothérapie (FLOT), puis on opère, puis on refait de la chimiothérapie. C'est ce qu'on appelle un traitement péri-opératoire.",
+    "contenu_simplifie": "On donne de la chimiothérapie, on opère, puis on redonne de la chimiothérapie.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi fait-on de la chimio avant l'opération de l'estomac ?",
+      "Qu'est-ce que le protocole FLOT ?"
+    ],
+    "mots_cles": ["FLOT", "péri-opératoire", "chirurgie gastrique"],
+    "contexte_marocain": "Le FLOT est devenu le standard au Maroc dans les centres experts.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n030",
+    "type": "definition",
+    "categorie": "Mélanome",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce qu'un mélanome ?",
+    "contenu": "C'est un cancer de la peau qui se développe à partir des grains de beauté (mélanocytes). C'est le plus grave des cancers de la peau, mais très bien soigné s'il est pris tôt.",
+    "contenu_simplifie": "C'est un cancer qui part parfois d'un grain de beauté. Il faut surveiller ses grains de beauté.",
+    "protocoles": [],
+    "questions_possibles": [
+      "À quoi ressemble un grain de beauté cancéreux ?",
+      "Le mélanome est-il un cancer grave ?"
+    ],
+    "mots_cles": ["mélanome", "peau", "grain de beauté", "ABCDE"],
+    "contexte_marocain": "L'exposition intense au soleil est un facteur de risque.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n031",
+    "type": "traitement_simple",
+    "categorie": "Mélanome",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un mélanome métastatique ?",
+    "contenu": "On utilise aujourd'hui soit l'immunothérapie (qui réveille le système immunitaire), soit des thérapies ciblées (si le cancer a une mutation BRAF).",
+    "contenu_simplifie": "On utilise des traitements puissants qui font appel au système immunitaire ou des comprimés ciblés.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quel traitement pour un mélanome avancé ?",
+      "Que faire si le mélanome s'est propagé ?"
+    ],
+    "mots_cles": ["immunothérapie", "BRAF", "thérapie ciblée"],
+    "contexte_marocain": "Ces traitements sont disponibles au Maroc dans les centres spécialisés.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n032",
+    "type": "definition",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du pancréas ?",
+    "contenu": "C'est un cancer très agressif, souvent diagnostiqué tard. Il cause parfois une jaunisse (peau jaune).",
+    "contenu_simplifie": "C'est un cancer grave du pancréas. Un signe peut être que la peau devient jaune.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi le cancer du pancréas est-il si grave ?",
+      "La jaunisse est-elle un signe de cancer ?"
+    ],
+    "mots_cles": ["pancréas", "ictère", "CA19-9", "agressif"],
+    "contexte_marocain": "Le diagnostic est souvent tardif, les traitements sont limités mais existent.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n033",
+    "type": "traitement_simple",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du pancréas métastatique ?",
+    "contenu": "La chimiothérapie est le traitement standard. Le protocole le plus efficace est le FOLFIRINOX, mais il est éprouvant.",
+    "contenu_simplifie": "On utilise la chimiothérapie. Le traitement le plus fort est le FOLFIRINOX.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle chimiothérapie pour le cancer du pancréas ?",
+      "Qu'est-ce que le FOLFIRINOX ?"
+    ],
+    "mots_cles": ["FOLFIRINOX", "Gemcitabine", "chimiothérapie palliatif"],
+    "contexte_marocain": "Le FOLFIRINOX est disponible dans les centres d'oncologie.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n034",
+    "type": "definition",
+    "categorie": "Tumeurs ORL",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du cavum (nasopharynx) ?",
+    "contenu": "C'est un cancer de la gorge profonde, derrière le nez. Il est plus fréquent au Maroc et au Maghreb qu'en Europe.",
+    "contenu_simplifie": "C'est un cancer de la gorge, derrière le nez, plus fréquent chez les Marocains.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi le cancer du cavum est-il fréquent au Maroc ?",
+      "Quels sont les symptômes d'un cancer du nasopharynx ?"
+    ],
+    "mots_cles": ["cavum", "nasopharynx", "UCNT", "EBV", "Maghreb"],
+    "contexte_marocain": "C'est une pathologie très spécifique et fréquente. L'INO de Rabat est un centre expert.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n035",
+    "type": "traitement_simple",
+    "categorie": "Tumeurs ORL",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du cavum ?",
+    "contenu": "La radiothérapie est le traitement de base, car la chirurgie est difficile à cet endroit. On y associe souvent de la chimiothérapie.",
+    "contenu_simplifie": "Le traitement principal est la radiothérapie, souvent avec de la chimiothérapie.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi n'opère-t-on pas toujours le cancer du cavum ?",
+      "Qu'est-ce que le protocole TPF ?"
+    ],
+    "mots_cles": ["radiothérapie", "Cisplatine", "TPF", "cavum"],
+    "contexte_marocain": "La radiothérapie conformationnelle est disponible à l'INO.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n036",
+    "type": "definition",
+    "categorie": "Cancer du rein",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer du rein ?",
+    "contenu": "Souvent découvert par hasard lors d'une échographie, il peut ne donner aucun symptôme. Le signe classique est la présence de sang dans les urines.",
+    "contenu_simplifie": "C'est un cancer souvent découvert par hasard. Il peut faire uriner du sang.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Comment trouve-t-on un cancer du rein ?",
+      "Le cancer du rein donne-t-il des symptômes ?"
+    ],
+    "mots_cles": ["rein", "carcinome rénal", "hématurie", "découverte fortuite"],
+    "contexte_marocain": "L'échographie abdominale est l'examen qui le découvre le plus souvent.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n037",
+    "type": "traitement_simple",
+    "categorie": "Cancer du rein",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer du rein métastatique ?",
+    "contenu": "On utilise deux grandes familles de traitements : l'immunothérapie et les thérapies ciblées (anti-angiogéniques). On les combine souvent.",
+    "contenu_simplifie": "On utilise des médicaments qui bloquent la formation des vaisseaux de la tumeur, ou qui réveillent les défenses.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle est la nouveauté dans le traitement du cancer du rein métastatique ?",
+      "Qu'est-ce que le Sunitinib ?"
+    ],
+    "mots_cles": ["Sunitinib", "Pembrolizumab", "immunothérapie", "TKI"],
+    "contexte_marocain": "Ces traitements sont disponibles pour les patients éligibles.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n038",
+    "type": "definition",
+    "categorie": "Tumeurs cérébrales",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce qu'un glioblastome ?",
+    "contenu": "C'est la tumeur du cerveau la plus fréquente et la plus agressive chez l'adulte. Le traitement est difficile, mais des progrès existent.",
+    "contenu_simplifie": "C'est la tumeur du cerveau la plus grave. On ne peut pas toujours l'enlever complètement.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les symptômes d'une tumeur au cerveau ?",
+      "Peut-on guérir d'un glioblastome ?"
+    ],
+    "mots_cles": ["cerveau", "glioblastome", "grade IV", "agressif"],
+    "contexte_marocain": "La neurochirurgie est disponible dans les CHU. Le Temozolomide est accessible.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n039",
+    "type": "traitement_simple",
+    "categorie": "Tumeurs cérébrales",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un glioblastome ?",
+    "contenu": "Après une opération pour enlever le maximum, on fait de la radiothérapie avec un médicament (Temozolomide), puis on continue le médicament seul.",
+    "contenu_simplifie": "On opère, puis on fait des rayons avec de la chimio (Temozolomide).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Qu'est-ce que le protocole de Stupp ?",
+      "À quoi sert le Temozolomide ?"
+    ],
+    "mots_cles": ["Temozolomide", "Stupp", "radiochimiothérapie", "gliome"],
+    "contexte_marocain": "Ce protocole est le standard de soins au Maroc.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n040",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Soins de support",
+    "titre": "Comment gérer la fatigue liée au cancer ?",
+    "contenu": "La fatigue est l'un des symptômes les plus fréquents. Contrairement aux idées reçues, le repos excessif peut aggraver la fatigue. Une activité physique douce et régulière (marche) est souvent bénéfique.",
+    "contenu_simplifie": "Si vous êtes fatigué, essayez de bouger un peu chaque jour, comme marcher 20 minutes. Cela aide souvent.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Comment ne pas être fatigué pendant la chimio ?",
+      "Faut-il se reposer ou faire du sport en cas de fatigue liée au cancer ?"
+    ],
+    "mots_cles": ["fatigue", "activité physique", "qualité de vie", "APA"],
+    "contexte_marocain": "Des programmes d'activité physique adaptée existent dans certains centres.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n041",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Soins de support",
+    "titre": "Alimentation et cancer : que manger pendant la chimiothérapie ?",
+    "contenu": "Il est important de manger suffisamment de protéines (viande, poisson, œufs). Si vous avez des nausées, préférez les petites quantités plusieurs fois par jour.",
+    "contenu_simplifie": "Mangez des protéines pour garder des forces. Mangez en petite quantité plusieurs fois par jour si vous avez mal au cœur.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels aliments éviter pendant la chimio ?",
+      "Comment lutter contre la perte d'appétit ?"
+    ],
+    "mots_cles": ["nutrition", "protéines", "nausées", "alimentation"],
+    "contexte_marocain": "Les diététiciens des hôpitaux peuvent vous conseiller.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n042",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Psychologie",
+    "titre": "Le soutien psychologique fait-il partie du traitement du cancer ?",
+    "contenu": "Oui, c'est essentiel. Le stress, l'anxiété et la dépression sont fréquents. En parler à un psychologue ou rejoindre un groupe de parole peut beaucoup aider.",
+    "contenu_simplifie": "Oui, c'est important. Le moral joue un rôle dans la tolérance aux traitements.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Existe-t-il des groupes de parole pour les malades du cancer au Maroc ?",
+      "Comment gérer l'angoisse d'une récidive ?"
+    ],
+    "mots_cles": ["psychologie", "anxiété", "soutien", "groupes de parole"],
+    "contexte_marocain": "Des psychologues sont disponibles à l'INO et dans les CHU. Des associations comme l'ACF (Association de lutte contre le cancer) offrent du soutien.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n043",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Droits des patients",
+    "titre": "Comment obtenir une aide financière pour le traitement du cancer au Maroc ?",
+    "contenu": "Plusieurs dispositifs existent : le RAMED pour les personnes à faible revenu, la CNSS et la CNOPS pour les salariés. La Fondation Lalla Salma peut aussi aider.",
+    "contenu_simplifie": "Renseignez-vous à l'hôpital. Le RAMED peut couvrir les frais pour les personnes sans assurance.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Le traitement du cancer est-il gratuit au Maroc ?",
+      "Comment faire une demande de RAMED pour un cancer ?"
+    ],
+    "mots_cles": ["RAMED", "CNSS", "CNOPS", "Fondation Lalla Salma", "aide financière"],
+    "contexte_marocain": "Les assistantes sociales de l'hôpital sont là pour vous guider dans ces démarches.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n044",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Vaccination",
+    "titre": "Le vaccin contre le cancer existe-t-il ?",
+    "contenu": "Non, il n'existe pas de vaccin contre le cancer en général. Mais on a des vaccins contre les virus qui CAUSENT certains cancers : le vaccin HPV (contre le cancer du col) et le vaccin hépatite B (contre le cancer du foie).",
+    "contenu_simplifie": "On ne peut pas se faire vacciner directement contre le cancer, mais on peut se vacciner contre les virus qui le provoquent (HPV, Hépatite B).",
+    "protocoles": [],
+    "questions_possibles": [
+      "Y a-t-il un vaccin pour éviter le cancer du col de l'utérus ?",
+      "Le vaccin contre l'hépatite B prévient-il le cancer du foie ?"
+    ],
+    "mots_cles": ["vaccin HPV", "hépatite B", "prévention", "cancer du col", "cancer du foie"],
+    "contexte_marocain": "Le vaccin HPV est recommandé pour les jeunes filles au Maroc.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n045",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Suivi",
+    "titre": "À quelle fréquence faire des contrôles après un cancer ?",
+    "contenu": "Le suivi dépend du type de cancer et du stade initial. En général, on fait une visite tous les 3 à 6 mois pendant les 2 à 3 premières années, puis annuellement.",
+    "contenu_simplifie": "Il faut consulter régulièrement votre oncologue, surtout les premières années, pour vérifier que tout va bien.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Combien de temps dure le suivi après un cancer du sein ?",
+      "Quels examens fait-on lors d'une surveillance post-cancer ?"
+    ],
+    "mots_cles": ["surveillance", "récidive", "consultation", "imagerie"],
+    "contexte_marocain": "Ces consultations sont prévues dans le parcours de soins au Maroc.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n046",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Sexualité",
+    "titre": "Peut-on avoir une vie sexuelle pendant et après un cancer ?",
+    "contenu": "Oui, c'est tout à fait possible, même si les traitements peuvent affecter la libido ou le confort (fatigue, sécheresse). Il ne faut pas hésiter à en parler à son médecin.",
+    "contenu_simplifie": "Oui, c'est possible. Si vous rencontrez des difficultés (fatigue, douleurs), parlez-en à votre médecin.",
+    "protocoles": [],
+    "questions_possibles": [
+      "La chimiothérapie affecte-t-elle la fertilité ou la sexualité ?",
+      "Comment retrouver une vie intime après un cancer du sein ?"
+    ],
+    "mots_cles": ["sexualité", "libido", "intimité", "qualité de vie"],
+    "contexte_marocain": "C'est un sujet encore tabou, mais les médecins sont formés pour en parler.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n047",
+    "type": "explication",
+    "categorie": "Soins de support",
+    "sous_categorie": "Urgences",
+    "titre": "Quels sont les signes d'urgence à connaître pendant la chimiothérapie ?",
+    "contenu": "Fièvre (plus de 38.5°C), frissons intenses, saignement anormal, douleur thoracique, essoufflement soudain. Il faut alors aller immédiatement aux urgences.",
+    "contenu_simplifie": "Allez aux urgences immédiatement si vous avez de la fièvre, des frissons, ou si vous saignez anormalement.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Que faire en cas de fièvre sous chimiothérapie ?",
+      "Quand faut-il appeler les urgences pendant un cancer ?"
+    ],
+    "mots_cles": ["urgence", "fièvre", "neutropénie", "sepsis", "hémorragie"],
+    "contexte_marocain": "Ne restez pas chez vous. Rendez-vous aux urgences de l'hôpital où vous êtes suivi ou le plus proche.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n048",
+    "type": "definition",
+    "categorie": "Cancer de l'œsophage",
+    "sous_categorie": "Généralités",
+    "titre": "Qu'est-ce que le cancer de l'œsophage ?",
+    "contenu": "Le cancer de l'œsophage se développe dans le tube qui transporte les aliments de la bouche vers l'estomac. Les principaux facteurs de risque sont le tabac, l'alcool et les brûlures d'estomac chroniques (reflux gastro-œsophagien).",
+    "contenu_simplifie": "C'est un cancer du tuyau qui descend la nourriture vers l'estomac. Il est souvent lié au tabac et à l'alcool.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quels sont les signes d'un cancer de l'œsophage ?",
+      "Le reflux gastrique peut-il causer un cancer de l'œsophage ?"
+    ],
+    "mots_cles": ["oesophage", "dysphagie", "reflux", "tabac", "alcool"],
+    "contexte_marocain": "Le diagnostic est souvent tardif car la difficulté à avaler n'apparaît qu'à un stade avancé.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n049",
+    "type": "symptomes",
+    "categorie": "Cancer de l'œsophage",
+    "sous_categorie": "Généralités",
+    "titre": "Quels sont les symptômes du cancer de l'œsophage ?",
+    "contenu": "Le symptôme le plus fréquent est la difficulté à avaler (dysphagie), d'abord pour les aliments solides, puis pour les liquides. On peut aussi avoir une perte de poids, des douleurs derrière le sternum ou une voix enrouée.",
+    "contenu_simplifie": "Le principal signe est d'avoir du mal à avaler, comme si la nourriture restait coincée dans la poitrine.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi perd-on du poids dans un cancer de l'œsophage ?",
+      "À quel moment faut-il consulter pour une difficulté à avaler ?"
+    ],
+    "mots_cles": ["dysphagie", "difficulté à avaler", "perte de poids", "douleur thoracique"],
+    "contexte_marocain": "Ces symptômes ne doivent pas être ignorés, surtout chez les fumeurs.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n050",
+    "type": "diagnostic",
+    "categorie": "Cancer de l'œsophage",
+    "sous_categorie": "Généralités",
+    "titre": "Comment diagnostique-t-on un cancer de l'œsophage ?",
+    "contenu": "Le diagnostic repose sur une endoscopie digestive haute (fibroscopie) qui permet de voir la tumeur et de faire une biopsie. Un scanner du thorax et de l'abdomen est ensuite réalisé pour voir l'extension.",
+    "contenu_simplifie": "Le médecin introduit une petite caméra par la bouche pour voir l'œsophage et prélever un morceau (biopsie).",
+    "protocoles": [],
+    "questions_possibles": [
+      "La fibroscopie est-elle douloureuse ?",
+      "Faut-il être à jeun pour une endoscopie de l'œsophage ?"
+    ],
+    "mots_cles": ["endoscopie", "fibroscopie", "biopsie", "scanner", "diagnostic"],
+    "contexte_marocain": "Cet examen est disponible dans les CHU et les grandes cliniques.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n051",
+    "type": "traitement_simple",
+    "categorie": "Cancer de l'œsophage",
+    "sous_categorie": "Généralités",
+    "titre": "Comment traite-t-on un cancer de l'œsophage localisé ?",
+    "contenu": "On utilise souvent une combinaison de radiothérapie et chimiothérapie (radiochimiothérapie) avant l'opération pour réduire la tumeur (protocole CROSS).",
+    "contenu_simplifie": "On fait de la radiothérapie et de la chimiothérapie ensemble pour réduire la tumeur, puis on opère.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi ne fait-on pas directement l'opération de l'œsophage ?",
+      "Qu'est-ce que le protocole CROSS ?"
+    ],
+    "mots_cles": ["CROSS", "radiochimiothérapie", "œsophagectomie", "néo-adjuvant"],
+    "contexte_marocain": "Les cancers de l'œsophage sont souvent pris en charge dans les CHU de Rabat, Casablanca et Fès.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n052",
+    "type": "definition",
+    "categorie": "Généralités",
+    "sous_categorie": "Concepts clés",
+    "titre": "Qu'est-ce que la radiothérapie en oncologie ?",
+    "contenu": "La radiothérapie est un traitement qui utilise des rayons (comme des rayons X très puissants) pour détruire les cellules cancéreuses là où elles se trouvent. C'est un traitement local, comme la chirurgie.",
+    "contenu_simplifie": "C'est un traitement qui envoie des rayons sur le cancer pour le brûler de l'intérieur. On ne sent rien pendant la séance.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Combien de temps dure une séance de radiothérapie ?",
+      "La radiothérapie donne-t-elle des boutons ou des brûlures sur la peau ?"
+    ],
+    "mots_cles": ["radiothérapie", "rayons", "séances", "effets secondaires", "peau"],
+    "contexte_marocain": "Les centres de radiothérapie existent à l'INO de Rabat, Casablanca, Marrakech, Fès et Oujda.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n053",
+    "type": "definition",
+    "categorie": "Généralités",
+    "sous_categorie": "Concepts clés",
+    "titre": "Qu'est-ce qu'une thérapie ciblée pour le cancer ?",
+    "contenu": "Contrairement à la chimiothérapie qui attaque toutes les cellules qui se divisent vite, la thérapie ciblée bloque une protéine spécifique présente sur certaines cellules cancéreuses. Elle agit comme une clé dans une serrure.",
+    "contenu_simplifie": "C'est un médicament qui attaque une anomalie précise du cancer. C'est souvent mieux toléré que la chimio.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Quelle est la différence entre thérapie ciblée et chimiothérapie ?",
+      "Comment savoir si je peux bénéficier d'une thérapie ciblée ?"
+    ],
+    "mots_cles": ["thérapie ciblée", "mutation", "gène", "biomarqueur", "TKI"],
+    "contexte_marocain": "Ces traitements sont prescrits après analyse de la tumeur, disponible à l'INO.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n054",
+    "type": "explication",
+    "categorie": "Soins de support",
+    "sous_categorie": "Gestion des effets secondaires",
+    "titre": "Que faire en cas de constipation causée par les médicaments contre la douleur (morphine) ?",
+    "contenu": "La morphine et les autres opioïdes ralentissent le transit. Il est important de boire beaucoup d'eau (1,5 à 2L par jour), de manger des aliments riches en fibres (pruneaux, légumes verts) et de prendre des laxatifs doux prescrits par votre médecin.",
+    "contenu_simplifie": "La morphine rend constipé. Buvez beaucoup d'eau, mangez des pruneaux, et utilisez les laxatifs prescrits.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi la morphine constipe-t-elle ?",
+      "Peut-on prendre du lait de magnésie pour la constipation liée à la morphine ?"
+    ],
+    "mots_cles": ["constipation", "morphine", "opioïdes", "laxatifs", "transit"],
+    "contexte_marocain": "Votre médecin vous prescrira un laxatif adapté. N'attendez pas que la constipation devienne sévère.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n055",
+    "type": "explication",
+    "categorie": "Soins de support",
+    "sous_categorie": "Gestion des effets secondaires",
+    "titre": "Comment gérer la sécheresse de la bouche après une radiothérapie de la tête et du cou ?",
+    "contenu": "La radiothérapie peut abîmer les glandes salivaires. Il faut boire fréquemment de petites gorgées d'eau, utiliser des substituts salivaires (gels ou sprays), sucer des glaçons ou des bonbons sans sucre, et éviter les aliments secs.",
+    "contenu_simplifie": "Buvez beaucoup d'eau, sucez des glaçons ou des bonbons durs. Évitez le pain sec et les biscuits.",
+    "protocoles": [],
+    "questions_possibles": [
+      "La sécheresse de bouche après une radiothérapie est-elle définitive ?",
+      "Quels produits acheter pour lutter contre la bouche sèche ?"
+    ],
+    "mots_cles": ["xérostomie", "bouche sèche", "radiothérapie", "salive", "cavum"],
+    "contexte_marocain": "Ces soins sont disponibles dans les services d'oncologie ORL.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n056",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Second cancer",
+    "titre": "Le traitement du cancer peut-il causer un autre cancer ?",
+    "contenu": "C'est très rare. Certaines chimiothérapies (comme les agents alkylants) ou la radiothérapie peuvent, après de très nombreuses années, augmenter légèrement le risque de développer un second cancer. Le bénéfice du traitement initial reste très largement supérieur à ce risque très faible.",
+    "contenu_simplifie": "C'est possible mais extrêmement rare. Le risque est très faible par rapport au bénéfice du traitement.",
+    "protocoles": [],
+    "questions_possibles": [
+      "La radiothérapie peut-elle donner un cancer des années après ?",
+      "Qu'est-ce qu'un second cancer ?"
+    ],
+    "mots_cles": ["second cancer", "carcinogenèse", "effet tardif", "alkylants", "radiothérapie"],
+    "contexte_marocain": "",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n057",
+    "type": "explication",
+    "categorie": "Soins de support",
+    "sous_categorie": "Nutrition",
+    "titre": "Pourquoi perd-on du poids pendant un cancer ?",
+    "contenu": "Plusieurs raisons : la tumeur consomme beaucoup d'énergie (cachexie), les traitements peuvent causer des nausées ou des aphtes, et la perte d'appétit est fréquente. Il est crucial de lutter contre cette fonte musculaire.",
+    "contenu_simplifie": "Le cancer fatigue le corps et peut couper l'appétit. Il faut essayer de manger des aliments riches en protéines (œufs, viande, poisson) pour garder des forces.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Comment lutter contre la perte de poids liée au cancer ?",
+      "Qu'appelle-t-on la cachexie cancéreuse ?"
+    ],
+    "mots_cles": ["cachexie", "perte de poids", "dénutrition", "protéines", "appétit"],
+    "contexte_marocain": "Les compléments nutritionnels oraux peuvent être prescrits.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n058",
+    "type": "diagnostic",
+    "categorie": "Généralités",
+    "sous_categorie": "Examens",
+    "titre": "Qu'est-ce qu'une biopsie et à quoi ça sert en oncologie ?",
+    "contenu": "Une biopsie consiste à prélever un petit morceau de la tumeur pour l'analyser au microscope. C'est l'examen qui confirme le diagnostic de cancer et permet de connaître le type précis de cellules.",
+    "contenu_simplifie": "On pique dans la tumeur pour en sortir un minuscule morceau qu'on regarde au microscope. C'est le seul examen qui donne la certitude du cancer.",
+    "protocoles": [],
+    "questions_possibles": [
+      "La biopsie est-elle douloureuse ?",
+      "Combien de temps faut-il pour avoir les résultats d'une biopsie ?"
+    ],
+    "mots_cles": ["biopsie", "histologie", "diagnostic", "prélèvement", "anatomopathologie"],
+    "contexte_marocain": "Cet examen est réalisable dans tous les CHU et hôpitaux d'oncologie.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n059",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Innovation",
+    "titre": "Qu'est-ce que l'oncologie de précision ?",
+    "contenu": "C'est l'analyse du profil génétique de la tumeur (recherche de mutations) pour choisir le traitement le plus adapté. Cela permet d'utiliser des thérapies ciblées ou de l'immunothérapie.",
+    "contenu_simplifie": "On analyse les défauts du cancer pour lui donner le médicament qui va le détruire avec précision.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi doit-on analyser la tumeur avant de commencer un traitement ?",
+      "Qu'est-ce qu'une mutation EGFR dans le cancer du poumon ?"
+    ],
+    "mots_cles": ["médecine de précision", "biomarqueur", "séquençage", "thérapie ciblée"],
+    "contexte_marocain": "Ces tests sont possibles à l'INO de Rabat.",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_n060",
+    "type": "explication",
+    "categorie": "Généralités",
+    "sous_categorie": "Questions fréquentes",
+    "titre": "Les médicaments contre le cancer (chimiothérapie, thérapie ciblée) sont-ils dangereux pour l'entourage ?",
+    "contenu": "Oui, les médicaments de chimiothérapie excrétés par la peau et les urines peuvent être dangereux pour les personnes en bonne santé (femmes enceintes, enfants). Il est conseillé de tirer la chasse d'eau, de laver soigneusement le linge et d'utiliser une protection (gants) si l'on manipule les urines du patient.",
+    "contenu_simplifie": "Les urines après une chimio peuvent contenir des résidus toxiques. Tirez la chasse, lavez-vous bien les mains, et soyez prudent avec les enfants.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Faut-il isoler un patient sous chimiothérapie ?",
+      "Quelles précautions prendre à la maison pendant la chimio ?"
+    ],
+    "mots_cles": ["précautions", "excrétion", "toxique", "entourage", "sécurité"],
+    "contexte_marocain": "Les infirmières vous expliquent ces précautions.",
+    "niveau": "simple"
+  },
+
+  {
+    "id": "doc_041_improved",
+    "type": "explication",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Le dépistage du cancer du sein au Maroc (Mammographie)",
+    "contenu_original": "Ce document est une amélioration des données existantes.",
+    "contenu": "Au Maroc, le dépistage organisé n'est pas encore généralisé, mais il est recommandé de faire une mammographie tous les 2 ans à partir de 50 ans. Les femmes ayant des antécédents familiaux doivent consulter un médecin plus tôt.",
+    "contenu_simplifie": "À partir de 50 ans, faites une mammographie (radio des seins) tous les 2 ans. Si votre mère a eu un cancer du sein, parlez-en à votre médecin.",
+    "protocoles": [],
+    "questions_possibles": [
+      "À partir de quel âge faire une mammographie au Maroc ?",
+      "La mammographie est-elle remboursée par la CNSS ou le RAMED ?"
+    ],
+    "mots_cles": ["mammographie", "dépistage", "seins", "cancer du sein", "Maroc"],
+    "contexte_marocain": "La mammographie est disponible dans les centres publics et privés.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_042_improved",
+    "type": "traitement_simple",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "La coloscopie : un examen qui peut sauver la vie",
+    "contenu": "La coloscopie permet non seulement de voir le côlon, mais aussi d'enlever les polypes avant qu'ils ne deviennent cancéreux. Seul un examen inconfortable (mais indolore) qui se fait sous sédation.",
+    "contenu_simplifie": "La coloscopie est une caméra qu'on introduit dans le côlon. On peut enlever les petites boules qui pourraient devenir un cancer.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Est-ce que la coloscopie fait mal ?",
+      "À quel âge faire une coloscopie pour prévenir le cancer ?"
+    ],
+    "mots_cles": ["coloscopie", "polype", "prévention", "dépistage", "côlon"],
+    "contexte_marocain": "Elle est réalisable dans les CHU et les cliniques privées. Le patient est endormi (sédation).",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_043_improved",
+    "type": "definition",
+    "categorie": "Cancer pulmonaire",
+    "sous_categorie": "Généralités",
+    "titre": "Comprendre le score PD-L1 dans le cancer du poumon",
+    "contenu": "PD-L1 est une protéine qui agit comme un 'frein' sur les cellules immunitaires. Les cancers qui fabriquent beaucoup de PD-L1 se cachent du système immunitaire. L'immunothérapie (Pembrolizumab) lève ce frein.",
+    "contenu_simplifie": "C'est un test sur la tumeur qui indique si le cancer se cache des défenses naturelles. Si le score est élevé, l'immunothérapie est très efficace.",
+    "protocoles": [],
+    "questions_possibles": [
+      "À quoi sert le test PD-L1 ?",
+      "Que signifie un score PD-L1 élevé dans le cancer du poumon ?"
+    ],
+    "mots_cles": ["PD-L1", "immunothérapie", "Pembrolizumab", "biomarqueur", "poumon"],
+    "contexte_marocain": "Ce test est réalisé au laboratoire d'anatomopathologie de l'INO.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "intermediaire"
+  },
+  {
+    "id": "doc_044_improved",
+    "type": "protocole_technique",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "RH+/HER2- - Concepts",
+    "titre": "Traitement du cancer du sein métastatique RH+/HER2- après échec des CDK4/6",
+    "contenu": "En cas de progression sous inhibiteur de CDK4/6 et hormonothérapie, plusieurs options existent : l'everolimus + exémestane (BOLERO-2), le fulvestrant seul ou associé à l'alpelisib si mutation PIK3CA (SOLAR-1), ou la chimiothérapie.",
+    "contenu_simplifie": "Quand les inhibiteurs CDK4/6 ne fonctionnent plus, on change de stratégie. On peut utiliser des comprimés (Everolimus) ou une chimiothérapie.",
+    "protocoles": [
+      "Everolimus 10mg/j + Exemestane 25mg/j",
+      "Fulvestrant 500mg IM J1, J15, J28 puis mensuel +/- Alpelisib 300mg/j si PIK3CA muté"
+    ],
+    "questions_possibles": [
+      "Que faire si le cancer du sein hormonodépendant ne répond plus au Palbociclib ?",
+      "Qu'est-ce que l'Everolimus dans le cancer du sein ?"
+    ],
+    "mots_cles": ["résistance CDK4/6", "Everolimus", "Alpelisib", "PIK3CA", "Fulvestrant"],
+    "contexte_marocain": "Ces molécules sont disponibles ou en voie d'accessibilité.",
+    "niveau": "expert",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM, Avril 2024"
+  },
+  {
+    "id": "doc_045_improved",
+    "type": "symptomes",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Généralités",
+    "titre": "Anémie et cancer colorectal : quel lien ?",
+    "conteu": "Un cancer du côlon droit peut saigner de façon minime mais continue. Cela provoque une anémie (manque de globules rouges) responsable d'une grande fatigue, sans forcément voir de sang dans les selles.",
+    "contenu_simplifie": "Un cancer du côté droit du côlon peut rendre anémié sans qu'on voie de sang. On découvre alors le cancer par une prise de sang.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi un cancer du côlon peut-il causer une anémie ?",
+      "La fatigue peut-elle être le seul signe d'un cancer ?"
+    ],
+    "mots_cles": ["anémie", "fatigue", "hémorragie occulte", "côlon droit"],
+    "contexte_marocain": "Une anémie inexpliquée chez une personne âgée doit faire cherche un cancer du côlon.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_046_improved",
+    "type": "prevention",
+    "categorie": "Généralités",
+    "sous_categorie": "Prévention",
+    "titre": "Les aliments à éviter (ou limiter) pour prévenir le cancer",
+    "contenu": "Les aliments ultra-transformés, la charcuterie (viandes transformées), les boissons sucrées et l'alcool sont des facteurs de risque de plusieurs cancers (estomac, côlon, sein, foie). A l'inverse, les fruits, légumes et légumineuses sont protecteurs.",
+    "contenu_simplifie": "Limitez la charcuterie, les sodas, l'alcool et les plats préparés. Mangez des fruits et légumes.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Est-ce que le thé ou le café protège du cancer ?",
+      "La viande rouge est-elle dangereuse ?"
+    ],
+    "mots_cles": ["alimentation", "prévention", "charcuterie", "alcool", "fibres"],
+    "contexte_marocain": "Privilégiez les repas traditionnels à base de légumes, poisson et huile d'olive.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_047_improved",
+    "type": "traitement_simple",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Généralités",
+    "titre": "Pourquoi porte-t-on une attelle (gonflette) après une chirurgie du sein ?",
+    "contenu": "L'ablation des ganglions sous le bras (curage) peut provoquer un lymphœdème (gonflement du bras). La contention manométrique par manchon aide à faire circuler la lymphe et à éviter que le bras ne gonfle.",
+    "contenu_simplifie": "Après une opération du sein, on porte une manche élastique pour éviter que le bras gonfle.",
+    "protocoles": [],
+    "questions_possibles": [
+      "Pourquoi mon bras est-il gonflé après mon opération du cancer ?",
+      "Où acheter une manchette de compression au Maroc ?"
+    ],
+    "mots_cles": ["lymphoedème", "curage axillaire", "manchon", "compression", "kinésithérapie"],
+    "contexte_marocain": "Les kinésithérapeutes formés en lymphologie existent dans les grandes villes.",
+    "source": "Guide des Protocoles Thérapeutiques en Oncologie, 6ème édition, AMFROM",
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_100",
+    "type": "definition",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer du sein ?",
+    "answer": "Le cancer du sein est une maladie où des cellules du sein se multiplient de façon anormale et forment une tumeur.",
+    "mots_cles": ["cancer", "sein", "definition"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_101",
+    "type": "symptomes",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer du sein ?",
+    "answer": "Les symptômes incluent une boule dans le sein, des changements de forme, une douleur ou un écoulement du mamelon.",
+    "mots_cles": ["symptomes", "sein"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_102",
+    "type": "diagnostic",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Général",
+    "question": "Comment diagnostiquer un cancer du sein ?",
+    "answer": "Le diagnostic se fait par mammographie, échographie et confirmation par biopsie.",
+    "mots_cles": ["diagnostic", "sein"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_103",
+    "type": "prevention",
+    "categorie": "Cancer du sein",
+    "sous_categorie": "Général",
+    "question": "Comment prévenir le cancer du sein ?",
+    "answer": "Le dépistage régulier, un mode de vie sain et l’allaitement peuvent réduire le risque.",
+    "mots_cles": ["prevention", "sein"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_104",
+    "type": "definition",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer colorectal ?",
+    "answer": "C’est un cancer qui touche le côlon ou le rectum, souvent à partir de polypes.",
+    "mots_cles": ["colon", "definition"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_105",
+    "type": "symptomes",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer colorectal ?",
+    "answer": "Sang dans les selles, troubles du transit, douleurs abdominales et fatigue.",
+    "mots_cles": ["symptomes", "colon"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_106",
+    "type": "diagnostic",
+    "categorie": "Cancer colorectal",
+    "sous_categorie": "Général",
+    "question": "Comment détecter un cancer colorectal ?",
+    "answer": "Par coloscopie et biopsie après un test de sang dans les selles.",
+    "mots_cles": ["diagnostic", "colon"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_107",
+    "type": "definition",
+    "categorie": "Cancer du poumon",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer du poumon ?",
+    "answer": "C’est un cancer qui se développe dans les cellules des poumons, souvent lié au tabac.",
+    "mots_cles": ["poumon", "definition"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_108",
+    "type": "symptomes",
+    "categorie": "Cancer du poumon",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer du poumon ?",
+    "answer": "Toux persistante, essoufflement, douleurs thoraciques, parfois du sang en toussant.",
+    "mots_cles": ["symptomes", "poumon"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_109",
+    "type": "diagnostic",
+    "categorie": "Cancer du poumon",
+    "sous_categorie": "Général",
+    "question": "Comment diagnostiquer un cancer du poumon ?",
+    "answer": "Par scanner thoracique et biopsie pour confirmer.",
+    "mots_cles": ["diagnostic", "poumon"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_110",
+    "type": "definition",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer de la prostate ?",
+    "answer": "C’est un cancer qui touche la prostate, une glande chez l’homme.",
+    "mots_cles": ["prostate", "definition"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_111",
+    "type": "symptomes",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer de la prostate ?",
+    "answer": "Difficulté à uriner, besoin fréquent d’uriner, douleurs osseuses dans les cas avancés.",
+    "mots_cles": ["symptomes", "prostate"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_112",
+    "type": "diagnostic",
+    "categorie": "Cancer de la prostate",
+    "sous_categorie": "Général",
+    "question": "Comment détecter un cancer de la prostate ?",
+    "answer": "Par dosage du PSA et biopsie de la prostate.",
+    "mots_cles": ["diagnostic", "prostate"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_113",
+    "type": "definition",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer du col de l'utérus ?",
+    "answer": "C’est un cancer lié souvent à une infection par le virus HPV.",
+    "mots_cles": ["col", "HPV"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_114",
+    "type": "prevention",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Général",
+    "question": "Comment prévenir le cancer du col utérin ?",
+    "answer": "Par vaccination contre le HPV et dépistage régulier (frottis).",
+    "mots_cles": ["prevention", "HPV"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_115",
+    "type": "symptomes",
+    "categorie": "Cancer du col utérin",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer du col utérin ?",
+    "answer": "Saignements anormaux, douleurs pelviennes, pertes vaginales.",
+    "mots_cles": ["symptomes", "col"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_116",
+    "type": "definition",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer de l'estomac ?",
+    "answer": "C’est un cancer qui se développe dans la paroi de l’estomac.",
+    "mots_cles": ["estomac"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_117",
+    "type": "symptomes",
+    "categorie": "Cancer de l'estomac",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer de l'estomac ?",
+    "answer": "Douleurs abdominales, perte de poids, nausées, fatigue.",
+    "mots_cles": ["symptomes", "estomac"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_118",
+    "type": "definition",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Général",
+    "question": "Qu'est-ce que le cancer du pancréas ?",
+    "answer": "C’est un cancer qui touche le pancréas, souvent diagnostiqué tardivement.",
+    "mots_cles": ["pancreas"],
+    "niveau": "simple"
+  },
+  {
+    "id": "doc_119",
+    "type": "symptomes",
+    "categorie": "Cancer du pancréas",
+    "sous_categorie": "Général",
+    "question": "Quels sont les symptômes du cancer du pancréas ?",
+    "answer": "Douleurs abdominales, jaunisse, perte de poids.",
+    "mots_cles": ["symptomes", "pancreas"],
+    "niveau": "simple"
+  }
+]
